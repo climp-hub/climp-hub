@@ -1,6 +1,6 @@
 {
   "username": "climp-hub",
-  "fetchedAt": "2026-11-28T23:13:16.351Z",
+  "fetchedAt": "2026-11-29T23:36:25.703Z",
   "availableYears": [
     2026,
     2025,
@@ -17090,7 +17090,7 @@
         {
           "name": "Nov",
           "firstDay": "2025-11-01",
-          "totalWeeks": 2
+          "totalWeeks": 1
         },
         {
           "name": "Dec",
@@ -17150,63 +17150,10 @@
         {
           "name": "Nov",
           "firstDay": "2026-11-01",
-          "totalWeeks": 4
+          "totalWeeks": 5
         }
       ],
       "weeks": [
-        {
-          "contributionDays": [
-            {
-              "date": "2025-11-23",
-              "contributionCount": 0,
-              "weekday": 0,
-              "intensity": 0,
-              "color": "#ebedf0"
-            },
-            {
-              "date": "2025-11-24",
-              "contributionCount": 0,
-              "weekday": 1,
-              "intensity": 0,
-              "color": "#ebedf0"
-            },
-            {
-              "date": "2025-11-25",
-              "contributionCount": 0,
-              "weekday": 2,
-              "intensity": 0,
-              "color": "#ebedf0"
-            },
-            {
-              "date": "2025-11-26",
-              "contributionCount": 0,
-              "weekday": 3,
-              "intensity": 0,
-              "color": "#ebedf0"
-            },
-            {
-              "date": "2025-11-27",
-              "contributionCount": 0,
-              "weekday": 4,
-              "intensity": 0,
-              "color": "#ebedf0"
-            },
-            {
-              "date": "2025-11-28",
-              "contributionCount": 0,
-              "weekday": 5,
-              "intensity": 0,
-              "color": "#ebedf0"
-            },
-            {
-              "date": "2025-11-29",
-              "contributionCount": 0,
-              "weekday": 6,
-              "intensity": 0,
-              "color": "#ebedf0"
-            }
-          ]
-        },
         {
           "contributionDays": [
             {
@@ -19958,6 +19905,17 @@
               "date": "2026-11-28",
               "contributionCount": 0,
               "weekday": 6,
+              "intensity": 0,
+              "color": "#ebedf0"
+            }
+          ]
+        },
+        {
+          "contributionDays": [
+            {
+              "date": "2026-11-29",
+              "contributionCount": 0,
+              "weekday": 0,
               "intensity": 0,
               "color": "#ebedf0"
             }

@@ -101,7 +101,7 @@ Hierarchical autonomous agent orchestration framework with scoped execution and 
 ### Public Open-Source Repositories
 | Repository | Focus | Stack |
 |---|---|---|
-| [`climp-hub`](https://github.com/climp-hub/climp-hub) | Interactive 3D GitHub contribution experience &amp; S3N5E profile | `JavaScript` · `Three.js` · `Node.js` |
+| [`climp-hub`](https://github.com/climp-hub/climp-hub) | S3N5E GitHub profile workstation &amp; telemetry visualization | `Markdown` · `SVG` · `GitHub Actions` |
 | [`hash-identifier`](https://github.com/climp-hub/hash-identifier) | Utility for identifying cryptographic and password hash formats | `Python` |
 | [`CyberSecurity`](https://github.com/climp-hub/CyberSecurity) | Security scripts and defensive/offensive utilities | `Python` |
 | [`SecurityQuizWebApp`](https://github.com/climp-hub/SecurityQuizWebApp) | Web-based cybersecurity knowledge assessment application | `JavaScript` · `Web` |
@@ -172,29 +172,6 @@ Hierarchical autonomous agent orchestration framework with scoped execution and 
 <p align="center">
   <sub>Generated from live <code>climp-hub</code> GitHub contribution data via <a href="https://github.com/partialHuman/contribution-city"><code>partialHuman/contribution-city</code></a> (<code>v1.3.0</code> · <code>floating-island</code> · <code>detailed</code> · <code>isometric</code> · <code>transparent-sky</code>).</sub>
 </p>
-
-<details>
-<summary><b>Interactive 3D Contribution Experience &amp; Isometric Archive</b></summary>
-
-<br>
-
-<p align="center">
-  <a href="https://climp-hub.github.io/climp-hub/">
-    <img src="profile-3d-contrib/profile-green-animate.svg" alt="3D Contribution Graph" width="100%" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://climp-hub.github.io/climp-hub/">
-    <img src="https://img.shields.io/badge/Launch-Interactive_3D_Dashboard-0e7490?style=for-the-badge" alt="Launch Interactive 3D Dashboard" />
-  </a>
-</p>
-
-<p align="center">
-  <img src="profile-3d-contrib/profile-3d-dark.svg" alt="Dark 3D Contribution Graph" width="100%" />
-</p>
-
-</details>
 
 <details>
 <summary><b>Decorative Workstation City Concept Artwork (Non-Data)</b></summary>

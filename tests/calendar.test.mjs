@@ -222,13 +222,6 @@ test('Suite 7: SVG generation and deterministic output', () => {
   assert.ok(svg1.endsWith('</svg>'), 'Generated SVG must end with </svg>');
   assert.ok(svg1.includes('viewBox="0 0 1200 680"'), 'SVG must include defined viewBox');
   assert.strictEqual(svg1, svg2, 'SVG generation must be strictly deterministic (identical outputs for identical inputs)');
-
-  // Verify static SVG files in repository
-  const darkSvgPath = path.join(REPO_ROOT, 'profile-3d-contrib', 'profile-3d-dark.svg');
-  assert.ok(fs.existsSync(darkSvgPath), 'profile-3d-dark.svg must exist');
-  const darkContent = fs.readFileSync(darkSvgPath, 'utf8');
-  assert.ok(darkContent.includes('climp-hub'), 'profile-3d-dark.svg must contain username');
-  assert.doesNotMatch(darkContent, /ghp_|github_pat_|repository|commit/i, 'Public SVG must contain no sensitive data');
 });
 
 // -----------------------------------------------------------------------------
@@ -261,18 +254,16 @@ test('Suite 8: Streak calculation correctness and compatibility', async (t) => {
     const readmePath = path.join(REPO_ROOT, 'README.md');
     const readme = fs.readFileSync(readmePath, 'utf8');
 
-    // Must reference the existing profile-green-animate.svg
-    assert.ok(readme.includes('profile-3d-contrib/profile-green-animate.svg'), 'README must retain reference to profile-green-animate.svg');
-    // Must contain original profile greeting and bio
+    // Must reference Contribution City SVG and core profile identity
+    assert.ok(readme.includes('assets/contribution-city.svg'), 'README must reference assets/contribution-city.svg');
     assert.ok(readme.includes("Hi, I'm KANISHQ 👋"), 'README must retain profile greeting');
     assert.ok(readme.includes("A cyber security enthusiast"), 'README must retain profile tagline');
-    assert.ok(readme.includes("Launch Interactive 3D Dashboard"), 'README must link to interactive dashboard');
 
-    // Existing SVG file must exist and be non-empty
-    const existingSvg = path.join(REPO_ROOT, 'profile-3d-contrib', 'profile-green-animate.svg');
-    assert.ok(fs.existsSync(existingSvg), 'Existing profile-green-animate.svg must not be deleted');
-    const stat = fs.statSync(existingSvg);
-    assert.ok(stat.size > 1000, 'profile-green-animate.svg must be non-empty');
+    // Contribution City SVG must exist and be non-empty
+    const citySvg = path.join(REPO_ROOT, 'assets', 'contribution-city.svg');
+    assert.ok(fs.existsSync(citySvg), 'assets/contribution-city.svg must exist');
+    const stat = fs.statSync(citySvg);
+    assert.ok(stat.size > 1000, 'assets/contribution-city.svg must be non-empty');
   });
 });
 

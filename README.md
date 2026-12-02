@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f6feb&height=140&section=header&text=climp-hub&fontSize=42&fontColor=e6edf3&animation=fadeIn&fontAlignY=35" width="100%" alt="climp-hub banner" />
+  <img src="assets/banner.svg" alt="climp-hub banner" width="100%" />
 </p>
 
 <h1 align="center">
@@ -15,7 +15,7 @@
   <img src="assets/headings/filesystem.svg" alt="climp-hub :: FILESYSTEM" width="100%" align="top" />
 </div>
 
-<details open>
+<details>
 <summary><img src="assets/headings/about.svg" alt="about.yml" width="96%" align="middle" /></summary>
 
 <br>
@@ -197,7 +197,7 @@ If you want to talk cybersecurity, CTFs, or open source, say hi.
 
 </details>
 
-<details open>
+<details>
 <summary><img src="assets/headings/heatmap.svg" alt="heatmap.csv" width="96%" align="middle" /></summary>
 
 <br>

@@ -1,0 +1,47 @@
+name: S3N5E Contribution City
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: s3n5e-contribution-city
+  cancel-in-progress: true
+
+jobs:
+  generate:
+    name: Generate S3N5E Contribution City
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout profile repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Generate Contribution City SVG
+        uses: partialHuman/contribution-city@96b08e073ca31d1eb96badeccb41a3044ed9d6bf # v1.3.0
+        with:
+          username: climp-hub
+          token: ${{ secrets.GITHUB_TOKEN }}
+          theme: cyberpunk
+          layout: floating-island
+          building-style: detailed
+          view-angle: isometric
+          background: transparent-sky
+          output: assets/contribution-city.svg
+
+      - name: Commit updated Contribution City SVG
+        run: |
+          set -euo pipefail
+          if git diff --quiet -- assets/contribution-city.svg && [ -z "$(git ls-files --others --exclude-standard -- assets/contribution-city.svg)" ]; then
+            echo "Contribution City SVG is unchanged."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/contribution-city.svg
+          git commit -m "chore(city): update S3N5E contribution city [skip ci]"
+          git push

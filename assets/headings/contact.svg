@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="880" height="40" viewBox="0 0 880 40" role="img" aria-label="contact.toml">
   <style>
-    .l{stroke:#3d444d;stroke-width:1;fill:none}
-    .d{fill:#7d8590}.n{fill:#388bfd}.e{fill:#d29922}
-    @media (prefers-color-scheme: light){.l{stroke:#d0d7de}.d{fill:#57606a}.n{fill:#0969da}.e{fill:#9a6700}}
+    .l{stroke:#164e63;stroke-width:1;fill:none}
+    .d{fill:#94a3b8}.n{fill:#22d3ee}.e{fill:#f59e0b}
+    @media (prefers-color-scheme: light){.l{stroke:#cbd5e1}.d{fill:#475569}.n{fill:#0e7490}.e{fill:#b45309}}
   </style>
   <path d="M0,38.5 H2.0 M215.0,38.5 H880" class="l"/>
   <path d="M2.0,38.5 V16 Q2.0,4 14.0,4 H203.0 Q215.0,4 215.0,16 V38.5" class="l"/>

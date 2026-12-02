@@ -1,45 +1,52 @@
+<!-- 1. S3N5E Hero Banner -->
 <p align="center">
-  <img src="assets/banner.png" alt="S3N5E // CONTRIBUTION CITY" width="100%" />
+  <img src="assets/s3n5e-banner.png" alt="S3N5E — Offensive Security, AI Security, Digital Forensics" width="100%" />
 </p>
 
-<h1 align="center">
-  Hi, I'm KANISHQ 👋
-  <img src="assets/wave.svg" alt="wave" width="36" height="36" align="middle" />
-</h1>
+<h1 align="center">Hi, I'm KANISHQ 👋</h1>
 
 <p align="center">
-  <img src="assets/terminal-boot.svg" width="100%" alt="climp-hub terminal boot sequence" />
+  <code>S3N5E</code> · <b>Cybersecurity Researcher &amp; Engineer</b><br>
+  <sub>M.Tech Cyber Security · National Forensic Sciences University (NFSU), Gandhinagar</sub>
+</p>
+
+<!-- 2. Terminal Boot Sequence -->
+<p align="center">
+  <img src="assets/terminal-boot.svg" width="100%" alt="S3N5E workstation boot sequence" />
 </p>
 
 <div align="center">
-  <img src="assets/headings/filesystem.svg" alt="climp-hub :: FILESYSTEM" width="100%" align="top" />
+  <img src="assets/headings/filesystem.svg" alt="S3N5E :: WORKSTATION" width="100%" align="top" />
 </div>
 
-<details>
-<summary><img src="assets/headings/about.svg" alt="about.yml" width="96%" align="middle" /></summary>
+<!-- 3. whoami -->
+<details open>
+<summary><img src="assets/headings/whoami.svg" alt="whoami.yml" width="96%" align="middle" /></summary>
 
 <br>
 
 <table>
 <tr>
-<td width="270" align="center">
-  <img src="assets/sidecard.svg" alt="KANISHQ" width="260" />
+<td width="270" align="center" valign="top">
+  <img src="assets/s3n5e-workstation-card.png" alt="S3N5E Forensic Workstation" width="260" />
 </td>
-<td>
+<td valign="top">
 
-A cyber security enthusiast and digital detective, unraveling the web’s secrets. I explore web security, digital forensics, and CTFs, and build interactive 3D visualizations and security tooling with **Python**, **JavaScript**, and **Node.js**.
+```yaml
+identity:
+  handle: S3N5E
+  name: KANISHQ
+  role: Cybersecurity Researcher & Engineer
+  affiliation: M.Tech Cyber Security — NFSU, Gandhinagar
+  specialisations:
+    - Offensive Security
+    - AI Security
+    - Digital Forensics
+```
 
-Security by curiosity, builder by habit.
+A cyber security enthusiast and researcher focused on adversarial testing, network detection engineering, UAV/digital forensics, and explainable AI for vulnerability analysis. I build forensic parsers, agentless monitoring pipelines, and multi-agent architectures grounded in evidence integrity and verifiable telemetry.
 
-🕵️‍♂️ Web security, recon &amp; digital forensics<br>
-🎯 Active CTF player on TryHackMe &amp; HackTheBox<br>
-🌐 Interactive 3D web experiences with Three.js<br>
-☕ Powered by coffee, terminal logs &amp; late-night packet captures<br>
-📈 One commit closer to the next discovery
-
-If you want to talk cybersecurity, CTFs, or open source, say hi.
-
-> **Known issues:** rabbit holes, encrypted payloads, and "it worked in the lab."
+**Primary Channels:** [Portfolio](https://s3n5e.netlify.app) · [ORCID](https://orcid.org/0009-0002-8493-0725) · [LinkedIn](https://www.linkedin.com/in/kanishq-290154214/) · [TryHackMe](https://tryhackme.com/p/S3N5E) · [Hack The Box](https://app.hackthebox.com/profile/1803320)
 
 </td>
 </tr>
@@ -47,128 +54,165 @@ If you want to talk cybersecurity, CTFs, or open source, say hi.
 
 </details>
 
+<!-- 4. security-arsenal -->
 <details>
-<summary><img src="assets/headings/requirements.svg" alt="requirements.txt" width="96%" align="middle" /></summary>
+<summary><img src="assets/headings/security-arsenal.svg" alt="security-arsenal.txt" width="96%" align="middle" /></summary>
 
 <br>
 
-<table align="center" width="100%">
-<tbody>
-<tr>
-<td align="center" valign="middle" colspan="2">
-<p><b>🛡️ Security &amp; Recon</b></p>
-</td>
-</tr>
-</tbody>
-<tbody>
-<tr>
-<td align="center" valign="middle" colspan="2">
-<p>
-  <img src="https://img.shields.io/badge/TRYHACKME-212c42?style=for-the-badge&logo=tryhackme&logoColor=white" alt="TRYHACKME" />
-  <img src="https://img.shields.io/badge/HACKTHEBOX-141d2b?style=for-the-badge&logo=hackthebox&logoColor=9fef00" alt="HACKTHEBOX" />
-  <img src="https://img.shields.io/badge/KALI%20LINUX-557c94?style=for-the-badge&logo=kalilinux&logoColor=white" alt="KALI LINUX" />
-  <img src="https://img.shields.io/badge/BURP%20SUITE-ff6633?style=for-the-badge&logo=burpsuite&logoColor=white" alt="BURP SUITE" />
-  <img src="https://img.shields.io/badge/WIRESHARK-1679a7?style=for-the-badge&logo=wireshark&logoColor=white" alt="WIRESHARK" />
-</p>
-</td>
-</tr>
-</tbody>
-<tbody>
-<tr>
-<td align="center" valign="middle" colspan="2">
-<p><b>🖥️ Languages &amp; Web</b></p>
-</td>
-</tr>
-</tbody>
-<tbody>
-<tr>
-<td align="center" valign="middle" colspan="2">
-<p>
-  <img src="https://img.shields.io/badge/PYTHON-3572A5?style=for-the-badge&logo=python&logoColor=white" alt="PYTHON" />
-  <img src="https://img.shields.io/badge/JAVASCRIPT-f7df1e?style=for-the-badge&logo=javascript&logoColor=black" alt="JAVASCRIPT" />
-  <img src="https://img.shields.io/badge/NODE.JS-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="NODE.JS" />
-  <img src="https://img.shields.io/badge/THREE.JS-000000?style=for-the-badge&logo=threedotjs&logoColor=white" alt="THREE.JS" />
-  <img src="https://img.shields.io/badge/BASH-4eaa25?style=for-the-badge&logo=gnubash&logoColor=white" alt="BASH" />
-  <img src="https://img.shields.io/badge/LINUX-fcc624?style=for-the-badge&logo=linux&logoColor=black" alt="LINUX" />
-</p>
-</td>
-</tr>
-</tbody>
-</table>
+| Domain | Technologies &amp; Tooling |
+|---|---|
+| **Offensive Security &amp; AppSec** | `Burp Suite` · `Nmap` · `Metasploit` · `Hashcat` · `MITRE ATT&CK` · `OWASP Top 10` · `Red Teaming` |
+| **Digital Forensics &amp; Telemetry** | `Arkime` · `Wireshark` · `PCAP Analysis` · `UAV Flight Telemetry` · `Chain-of-Custody Modeling` · `CesiumJS` |
+| **AI Security &amp; Detection** | `Anomaly Detection` · `Explainable AI (XAI)` · `Detection Engineering` · `Multi-Agent Orchestration` · `LLM Guardrails` |
+| **Engineering &amp; Systems** | `Python` · `TypeScript` · `JavaScript` · `Node.js` · `C / C++` · `Bash` · `Linux` · `Three.js` · `ESP32` |
 
 </details>
 
+<!-- 5. engineering-projects -->
 <details>
-<summary><img src="assets/headings/makefile.svg" alt="Makefile" width="96%" align="middle" /></summary>
+<summary><img src="assets/headings/engineering-projects.svg" alt="engineering-projects" width="96%" align="middle" /></summary>
+
+<br>
+
+> **Note:** Several research and security engineering systems below are private or unreleased prototypes. Architectural summaries are sanitized; no private source code or internal endpoints are exposed.
+
+### AgentLessSOC · *Security Engineering Prototype*
+Agentless network monitoring and security detection engineering pipeline designed to inspect traffic without endpoint agents.
+- **Capabilities:** Agentless network telemetry ingestion, HTTP attack detection, PCAP investigation, and **Arkime** session indexing.
+```text
+[Network Tap / PCAP] ──▶ [HTTP & Protocol Parsers] ──▶ [Detection Rules Engine] ──▶ [Arkime Session Store & Triage]
+```
+
+### DroneParser / Project Parser · *Forensic Engineering Prototype*
+Multi-vendor UAV telemetry parser built around evidence preservation and spatiotemporal verification.
+- **Capabilities:** Multi-vendor drone telemetry parsing, canonical forensic data models, cryptographic evidence integrity &amp; chain-of-custody tracking, flight anomaly detection, and 3D flight path reconstruction using **CesiumJS**.
+```text
+[Vendor Flight Logs] ──▶ [Canonical Forensic Model + Integrity Hash] ──▶ [Anomaly Detector] ──▶ [CesiumJS 3D Replay]
+```
+
+### AgentOnTheBeach · *Multi-Agent Architecture Prototype*
+Hierarchical autonomous agent orchestration framework with scoped execution and oversight.
+- **Capabilities:** Multi-tier autonomous agents, department-based task delegation, LLM integrations, and a supervisory review architecture before final action or output release.
+```text
+[Task Ingress] ──▶ [Orchestrator Tier] ──▶ [Department Agents (LLM)] ──▶ [Supervisory Review Gate] ──▶ [Verified Output]
+```
+
+### Public Open-Source Repositories
+| Repository | Focus | Stack |
+|---|---|---|
+| [`climp-hub`](https://github.com/climp-hub/climp-hub) | Interactive 3D GitHub contribution experience &amp; S3N5E profile | `JavaScript` · `Three.js` · `Node.js` |
+| [`hash-identifier`](https://github.com/climp-hub/hash-identifier) | Utility for identifying cryptographic and password hash formats | `Python` |
+| [`CyberSecurity`](https://github.com/climp-hub/CyberSecurity) | Security scripts and defensive/offensive utilities | `Python` |
+| [`SecurityQuizWebApp`](https://github.com/climp-hub/SecurityQuizWebApp) | Web-based cybersecurity knowledge assessment application | `JavaScript` · `Web` |
+
+</details>
+
+<!-- 6. research -->
+<details>
+<summary><img src="assets/headings/research.svg" alt="research.bib" width="96%" align="middle" /></summary>
+
+<br>
+
+### AI-Powered Vulnerability Assessment · *ICISPD 2025*
+- **Focus:** Metadata-driven vulnerability assessment combining anomaly detection and **Explainable AI (XAI)** to surface interpretable risk signals without opaque black-box scoring.
+- **Status:** Conference research presented at **ICISPD 2025**.
+
+### SRAM PUF Research · *Hardware Authentication Research*
+- **Focus:** Investigating **ESP32** SRAM startup characteristics as a Physical Unclonable Function (PUF) for lightweight hardware authentication, evaluating intra-device repeatability and inter-device uniqueness.
+- **Status:** Ongoing academic hardware security research at **NFSU, Gandhinagar**.
+
+- **Research Profile:** [ORCID 0009-0002-8493-0725](https://orcid.org/0009-0002-8493-0725)
+
+</details>
+
+<!-- 7. credentials -->
+<details>
+<summary><img src="assets/headings/credentials.svg" alt="credentials.pem" width="96%" align="middle" /></summary>
+
+<br>
+
+| Certification | Issuer | Date |
+|---|---|---|
+| **Certified Red Team Analyst (CRTA)** | Cyberwarfare Labs | 2026-07-12 |
+| **Jr Penetration Tester (PT1)** | TryHackMe | 2025-08-26 |
+| **eLearnSecurity Junior Penetration Tester (eJPT)** | INE | 2025-05-22 |
+| **Certified Ethical Hacker (CEH) Master** | EC-Council | 2024-12-24 |
+| **Certified AppSec Practitioner (CAP)** | The SecOps Group | 2024-12-06 |
+| **Certified Ethical Hacker (CEH) Practical** | EC-Council | 2024-11-15 |
+| **Certified Ethical Hacker (CEH)** | EC-Council | 2024-10-15 |
+| **Certified in Cybersecurity (CC)** | ISC² | 2024-02-03 |
+| **MTA: Introduction to Programming Using Python** | Microsoft | 2022-01-08 |
+
+</details>
+
+<!-- 8. labs -->
+<details>
+<summary><img src="assets/headings/labs.svg" alt="labs.ovpn" width="96%" align="middle" /></summary>
+
+<br>
+
+| Platform | Handle / Profile | Verified Practice Areas &amp; Milestones |
+|---|---|---|
+| **TryHackMe** | [`S3N5E`](https://tryhackme.com/p/S3N5E) | Web application hacking, Burp Suite, pentesting principles, hash cracking, Advent of Cyber 2024 |
+| **Hack The Box** | [`Profile #1803320`](https://app.hackthebox.com/profile/1803320) | Seasonal labs (Season 8 Silver, Season 6 &amp; 8 Bronze), HTB Academy Broken Authentication &amp; Server-side Attacks |
+
+</details>
+
+<!-- 9. contribution-city -->
+<details open>
+<summary><img src="assets/headings/contribution-city.svg" alt="contribution-city.svg" width="96%" align="middle" /></summary>
 
 <br>
 
 <p align="center">
-  <a href="https://github.com/climp-hub/climp-hub">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=climp-hub&repo=climp-hub&border_radius=8&description_lines_count=2&bg_color=0d1117&border_color=30363d&title_color=ffd27a&icon_color=5cc8ff&text_color=c9d1d9&ring_color=5cc8ff">
-      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=climp-hub&repo=climp-hub&border_radius=8&description_lines_count=2&bg_color=ffffff&border_color=d0d7de&title_color=9a6700&icon_color=0969da&text_color=24292f">
-      <img src="https://github-readme-stats.vercel.app/api/pin/?username=climp-hub&repo=climp-hub&border_radius=8&description_lines_count=2&bg_color=0d1117&border_color=30363d&title_color=ffd27a&icon_color=5cc8ff&text_color=c9d1d9&ring_color=5cc8ff" alt="climp-hub" width="49%" />
-    </picture>
-  </a>
-  <a href="https://github.com/climp-hub/hash-identifier">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=climp-hub&repo=hash-identifier&border_radius=8&description_lines_count=2&bg_color=0d1117&border_color=30363d&title_color=ffd27a&icon_color=5cc8ff&text_color=c9d1d9&ring_color=5cc8ff">
-      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=climp-hub&repo=hash-identifier&border_radius=8&description_lines_count=2&bg_color=ffffff&border_color=d0d7de&title_color=9a6700&icon_color=0969da&text_color=24292f">
-      <img src="https://github-readme-stats.vercel.app/api/pin/?username=climp-hub&repo=hash-identifier&border_radius=8&description_lines_count=2&bg_color=0d1117&border_color=30363d&title_color=ffd27a&icon_color=5cc8ff&text_color=c9d1d9&ring_color=5cc8ff" alt="hash-identifier" width="49%" />
-    </picture>
-  </a>
+  <img src="assets/contribution-city.svg" alt="S3N5E GitHub Contribution City generated from climp-hub contribution data" width="100%" />
 </p>
+
 <p align="center">
-  <a href="https://github.com/climp-hub/CyberSecurity">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=climp-hub&repo=CyberSecurity&border_radius=8&description_lines_count=2&bg_color=0d1117&border_color=30363d&title_color=ffd27a&icon_color=5cc8ff&text_color=c9d1d9">
-      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=climp-hub&repo=CyberSecurity&border_radius=8&description_lines_count=2&bg_color=ffffff&border_color=d0d7de&title_color=9a6700&icon_color=0969da&text_color=24292f">
-      <img src="https://github-readme-stats.vercel.app/api/pin/?username=climp-hub&repo=CyberSecurity&border_radius=8&description_lines_count=2&bg_color=0d1117&border_color=30363d&title_color=ffd27a&icon_color=5cc8ff&text_color=c9d1d9" alt="CyberSecurity" width="49%" />
-    </picture>
-  </a>
-  <a href="https://github.com/climp-hub/SecurityQuizWebApp">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=climp-hub&repo=SecurityQuizWebApp&border_radius=8&description_lines_count=2&bg_color=0d1117&border_color=30363d&title_color=ffd27a&icon_color=5cc8ff&text_color=c9d1d9">
-      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=climp-hub&repo=SecurityQuizWebApp&border_radius=8&description_lines_count=2&bg_color=ffffff&border_color=d0d7de&title_color=9a6700&icon_color=0969da&text_color=24292f">
-      <img src="https://github-readme-stats.vercel.app/api/pin/?username=climp-hub&repo=SecurityQuizWebApp&border_radius=8&description_lines_count=2&bg_color=0d1117&border_color=30363d&title_color=ffd27a&icon_color=5cc8ff&text_color=c9d1d9" alt="SecurityQuizWebApp" width="49%" />
-    </picture>
+  <sub>Generated from live <code>climp-hub</code> GitHub contribution data via <a href="https://github.com/partialHuman/contribution-city"><code>partialHuman/contribution-city</code></a> (<code>v1.3.0</code> · <code>floating-island</code> · <code>detailed</code> · <code>isometric</code> · <code>transparent-sky</code>).</sub>
+</p>
+
+<details>
+<summary><b>Interactive 3D Contribution Experience &amp; Isometric Archive</b></summary>
+
+<br>
+
+<p align="center">
+  <a href="https://climp-hub.github.io/climp-hub/">
+    <img src="profile-3d-contrib/profile-green-animate.svg" alt="3D Contribution Graph" width="100%" />
   </a>
 </p>
 
-<table align="center" width="100%">
-<thead>
-<tr>
-<th width="40%" align="left">Project</th>
-<th width="40%" align="left">Stack</th>
-<th width="20%" align="center">Status</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td width="40%"><b>Interactive 3D Contribution Hub</b><br><sub>3D voxel calendar &amp; SVG generator</sub></td>
-<td width="40%"><img src="https://img.shields.io/badge/THREE.JS-000000?style=flat-square&logo=threedotjs&logoColor=white" alt="THREE.JS" /> <img src="https://img.shields.io/badge/NODE.JS-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="NODE.JS" /></td>
-<td width="20%" align="center"><img src="https://img.shields.io/badge/LIVE-2ea043?style=flat-square" alt="live" /></td>
-</tr>
-</tbody>
-<tbody>
-<tr>
-<td width="40%"><b>Hash Identifier</b><br><sub>Cryptographic &amp; password hash detector</sub></td>
-<td width="40%"><img src="https://img.shields.io/badge/PYTHON-3572A5?style=flat-square&logo=python&logoColor=white" alt="PYTHON" /> <img src="https://img.shields.io/badge/SECURITY-d94f00?style=flat-square" alt="SECURITY" /></td>
-<td width="20%" align="center"><img src="https://img.shields.io/badge/ACTIVE-388bfd?style=flat-square" alt="active" /></td>
-</tr>
-</tbody>
-<tbody>
-<tr>
-<td width="40%"><b>Security Quiz Web App</b><br><sub>Interactive cybersecurity knowledge trainer</sub></td>
-<td width="40%"><img src="https://img.shields.io/badge/JAVASCRIPT-f7df1e?style=flat-square&logo=javascript&logoColor=black" alt="JAVASCRIPT" /> <img src="https://img.shields.io/badge/WEB-0969da?style=flat-square" alt="WEB" /></td>
-<td width="20%" align="center"><img src="https://img.shields.io/badge/IN%20PROGRESS-ffb454?style=flat-square" alt="in progress" /></td>
-</tr>
-</tbody>
-</table>
+<p align="center">
+  <a href="https://climp-hub.github.io/climp-hub/">
+    <img src="https://img.shields.io/badge/Launch-Interactive_3D_Dashboard-0e7490?style=for-the-badge" alt="Launch Interactive 3D Dashboard" />
+  </a>
+</p>
+
+<p align="center">
+  <img src="profile-3d-contrib/profile-3d-dark.svg" alt="Dark 3D Contribution Graph" width="100%" />
+</p>
 
 </details>
 
+<details>
+<summary><b>Decorative Workstation City Concept Artwork (Non-Data)</b></summary>
+
+<br>
+
+<p align="center">
+  <img src="assets/s3n5e-city-concept.png" alt="S3N5E decorative cyberpunk city concept artwork" width="100%" />
+</p>
+<p align="center">
+  <sub>Decorative cyberpunk concept illustration only — does not represent live GitHub contribution metrics.</sub>
+</p>
+
+</details>
+
+</details>
+
+<!-- 10. metrics -->
 <details>
 <summary><img src="assets/headings/metrics.svg" alt="metrics.json" width="96%" align="middle" /></summary>
 
@@ -176,123 +220,48 @@ If you want to talk cybersecurity, CTFs, or open source, say hi.
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=climp-hub&show_icons=true&bg_color=0d1117&border_color=30363d&title_color=ffd27a&icon_color=5cc8ff&text_color=c9d1d9&ring_color=5cc8ff">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=climp-hub&show_icons=true&bg_color=ffffff&border_color=d0d7de&title_color=9a6700&icon_color=0969da&text_color=24292f&ring_color=0969da">
-    <img src="https://github-readme-stats.vercel.app/api?username=climp-hub&show_icons=true&bg_color=0d1117&border_color=30363d&title_color=ffd27a&icon_color=5cc8ff&text_color=c9d1d9&ring_color=5cc8ff" alt="github stats" height="160" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=climp-hub&show_icons=true&bg_color=050811&border_color=164e63&title_color=22d3ee&icon_color=14b8a6&text_color=e2e8f0&ring_color=06b6d4">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=climp-hub&show_icons=true&bg_color=ffffff&border_color=cbd5e1&title_color=0e7490&icon_color=0f766e&text_color=0f172a&ring_color=0e7490">
+    <img src="https://github-readme-stats.vercel.app/api?username=climp-hub&show_icons=true&bg_color=050811&border_color=164e63&title_color=22d3ee&icon_color=14b8a6&text_color=e2e8f0&ring_color=06b6d4" alt="GitHub statistics" height="160" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=climp-hub&background=0d1117&border=30363d&stroke=30363d&ring=5cc8ff&fire=ffd27a&currStreakNum=e6edf3&sideNums=5cc8ff&currStreakLabel=ffd27a&sideLabels=c9d1d9&dates=8b949e">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=climp-hub&background=ffffff&border=d0d7de&stroke=d0d7de&ring=0969da&fire=9a6700&currStreakNum=24292f&sideNums=0969da&currStreakLabel=9a6700&sideLabels=57606a&dates=57606a">
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=climp-hub&background=0d1117&border=30363d&stroke=30363d&ring=5cc8ff&fire=ffd27a&currStreakNum=e6edf3&sideNums=5cc8ff&currStreakLabel=ffd27a&sideLabels=c9d1d9&dates=8b949e" alt="streak stats" height="160" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=climp-hub&background=050811&border=164e63&stroke=164e63&ring=06b6d4&fire=f59e0b&currStreakNum=e2e8f0&sideNums=22d3ee&currStreakLabel=f59e0b&sideLabels=94a3b8&dates=64748b">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=climp-hub&background=ffffff&border=cbd5e1&stroke=cbd5e1&ring=0e7490&fire=b45309&currStreakNum=0f172a&sideNums=0e7490&currStreakLabel=b45309&sideLabels=475569&dates=64748b">
+    <img src="https://github-readme-streak-stats.herokuapp.com/?user=climp-hub&background=050811&border=164e63&stroke=164e63&ring=06b6d4&fire=f59e0b&currStreakNum=e2e8f0&sideNums=22d3ee&currStreakLabel=f59e0b&sideLabels=94a3b8&dates=64748b" alt="GitHub streak statistics" height="160" />
   </picture>
 </p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=climp-hub&layout=compact&langs_count=8&card_width=460&bg_color=0d1117&border_color=30363d&title_color=ffd27a&icon_color=5cc8ff&text_color=c9d1d9&ring_color=5cc8ff">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=climp-hub&layout=compact&langs_count=8&card_width=460&bg_color=ffffff&border_color=d0d7de&title_color=9a6700&icon_color=0969da&text_color=24292f&ring_color=0969da">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=climp-hub&layout=compact&langs_count=8&card_width=460&bg_color=0d1117&border_color=30363d&title_color=ffd27a&icon_color=5cc8ff&text_color=c9d1d9&ring_color=5cc8ff" alt="most used languages" />
-  </picture>
-</p>
-
-</details>
-
-<details>
-<summary><img src="assets/headings/heatmap.svg" alt="heatmap.csv" width="96%" align="middle" /></summary>
-
-<br>
 
 <p align="center">
   <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="https://raw.githubusercontent.com/climp-hub/climp-hub/output/city-dark.svg"
-    />
-    <source
-      media="(prefers-color-scheme: light)"
-      srcset="https://raw.githubusercontent.com/climp-hub/climp-hub/output/city-light.svg"
-    />
-    <img
-      src="https://raw.githubusercontent.com/climp-hub/climp-hub/output/city-dark.svg"
-      alt="climp-hub contribution city"
-      width="100%"
-    />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=climp-hub&layout=compact&langs_count=8&card_width=460&bg_color=050811&border_color=164e63&title_color=22d3ee&icon_color=14b8a6&text_color=e2e8f0&ring_color=06b6d4">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=climp-hub&layout=compact&langs_count=8&card_width=460&bg_color=ffffff&border_color=cbd5e1&title_color=0e7490&icon_color=0f766e&text_color=0f172a&ring_color=0e7490">
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=climp-hub&layout=compact&langs_count=8&card_width=460&bg_color=050811&border_color=164e63&title_color=22d3ee&icon_color=14b8a6&text_color=e2e8f0&ring_color=06b6d4" alt="Most used languages" />
   </picture>
 </p>
 
 </details>
 
-<details>
-<summary><img src="assets/headings/calendar-3d.svg" alt="3d-contrib.svg" width="96%" align="middle" /></summary>
-
-<br>
-
-<p align="center">
-  <a href="https://climp-hub.github.io/climp-hub/">
-    <img src="profile-3d-contrib/profile-green-animate.svg" alt="3D Contribution Graph" width="100%">
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://climp-hub.github.io/climp-hub/">
-    <img src="https://img.shields.io/badge/🎮_Launch-Interactive_3D_Experience-238636?style=for-the-badge&logo=three.js&logoColor=white" alt="Launch Interactive 3D Dashboard">
-  </a>
-</p>
-
-<details align="center">
-  <summary><b>🌙 View High-Contrast Dark 3D Isometric Calendar</b></summary>
-  <br>
-  <img src="profile-3d-contrib/profile-3d-dark.svg" alt="Dark 3D Contribution Graph" width="100%">
-</details>
-
-</details>
-
+<!-- 11. contact -->
 <details>
 <summary><img src="assets/headings/contact.svg" alt="contact.toml" width="96%" align="middle" /></summary>
 
 <br>
 
-<table align="center" width="100%">
-<tbody>
-<tr>
-<td align="center" valign="middle" colspan="2">
-<p><b>📬 On the clock, find me here</b></p>
-</td>
-<td align="center" valign="middle" colspan="2">
-<p><b>🎯 Security platforms &amp; research</b></p>
-</td>
-</tr>
-</tbody>
-<tbody>
-<tr>
-<td align="center" valign="middle" colspan="2">
-<p>
-  <a href="https://s3n5e.netlify.app"><img src="https://img.shields.io/badge/PORTFOLIO-0d1117?style=for-the-badge&logo=googlechrome&logoColor=white" alt="PORTFOLIO" /></a>
-  <a href="https://www.linkedin.com/in/kanishq-290154214/"><img src="https://img.shields.io/badge/LINKEDIN-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LINKEDIN" /></a>
-  <a href="https://x.com/kanishq5054"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
-</p>
-</td>
-<td align="center" valign="middle" colspan="2">
-<p>
-  <a href="https://tryhackme.com/p/S3N5E"><img src="https://img.shields.io/badge/TRYHACKME-212c42?style=for-the-badge&logo=tryhackme&logoColor=white" alt="TRYHACKME" /></a>
-  <a href="https://app.hackthebox.com/profile/1803320"><img src="https://img.shields.io/badge/HACKTHEBOX-141d2b?style=for-the-badge&logo=hackthebox&logoColor=9fef00" alt="HACKTHEBOX" /></a>
-  <a href="https://orcid.org/0009-0002-8493-0725"><img src="https://img.shields.io/badge/ORCID-a6ce39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID" /></a>
-</p>
-</td>
-</tr>
-</tbody>
-</table>
+| Channel | Link |
+|---|---|
+| **Portfolio** | [s3n5e.netlify.app](https://s3n5e.netlify.app) |
+| **LinkedIn** | [linkedin.com/in/kanishq-290154214](https://www.linkedin.com/in/kanishq-290154214/) |
+| **ORCID** | [orcid.org/0009-0002-8493-0725](https://orcid.org/0009-0002-8493-0725) |
+| **TryHackMe** | [tryhackme.com/p/S3N5E](https://tryhackme.com/p/S3N5E) |
+| **Hack The Box** | [app.hackthebox.com/profile/1803320](https://app.hackthebox.com/profile/1803320) |
+| **GitHub** | [github.com/climp-hub](https://github.com/climp-hub) |
 
 </details>
 
 <div align="center">
-  <img src="assets/headings/filesystem-bottom.svg" alt="climp-hub :: FILESYSTEM" width="100%" />
+  <img src="assets/headings/filesystem-bottom.svg" alt="S3N5E :: WORKSTATION" width="100%" />
 </div>
 
 <div align="center">
-  <img src="assets/headings/devnote.svg" width="100%" alt="devnote.txt — personal developer note" />
+  <img src="assets/headings/devnote.svg" width="100%" alt="devnote.txt — S3N5E researcher note" />
 </div>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f6feb&height=100&section=footer" width="100%" />
-</p>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="88" viewBox="0 0 880 88" role="img" aria-label="climp-hub :: FILESYSTEM - cybersecurity and developer archive - open">
+  <style>
+    .l{stroke:#3d444d;stroke-width:1;fill:none}
+    .m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace}
+    .t{font-size:18px;font-weight:700}
+    .s{font-size:12px;letter-spacing:.6px}
+    .o{font-size:13px;font-weight:700}
+    .a{fill:#d29922}
+    .c{fill:#388bfd}
+    .k{fill:#39c5cf}
+    .sub{fill:#7d8590}
+    .fo{fill:#388bfd}
+    .ob{fill:#2ea043;fill-opacity:.15;stroke:#2ea043;stroke-opacity:.6}
+    .dot{fill:#3fb950}
+    .ot{fill:#e6edf3}
+    @media (prefers-color-scheme: light){
+      .l{stroke:#d0d7de}
+      .a{fill:#9a6700}
+      .c{fill:#0969da}
+      .k{fill:#0a7f89}
+      .sub{fill:#57606a}
+      .fo{fill:#0969da}
+      .dot{fill:#1a7f37}
+      .ot{fill:#1f2328}
+      .ob{stroke:#1a7f37}
+    }
+  </style>
+  <path class="l" d="M1,65.5 V12 Q1,1 12,1 H868 Q879,1 879,12 V65.5"/>
+  <path class="l" d="M0,65.5 H880"/>
+  <path class="l" d="M1,65.5 V88 M879,65.5 V88"/>
+  <g transform="translate(26,17)">
+    <path class="fo" d="M0,5 Q0,1 4,1 H13 L17,5.5 H34 Q38,5.5 38,9.5 V28 Q38,32 34,32 H4 Q0,32 0,28 Z"/>
+    <path d="M0,12 H38" stroke="#000" stroke-opacity=".3" stroke-width="1.5" fill="none"/>
+    <rect x="31" y="14" width="3" height="11" rx="1" fill="#000" fill-opacity=".45"/>
+  </g>
+  <path class="l" d="M80,13 V53"/>
+  <text class="m t" x="96" y="31" xml:space="preserve"><tspan class="a">climp-hub</tspan><tspan class="k"> :: </tspan><tspan class="c">FILESYSTEM</tspan></text>
+  <text class="m s sub" x="96" y="50">CYBERSECURITY &amp; DEVELOPER ARCHIVE</text>
+  <rect class="ob" x="803.5" y="20.5" width="64" height="25" rx="4"/>
+  <circle class="dot" cx="817" cy="33" r="4"/>
+  <text class="m o ot" x="827" y="38">OPEN</text>
+</svg>

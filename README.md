@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="climp-hub banner" width="100%" />
+  <img src="assets/banner.png" alt="S3N5E // CONTRIBUTION CITY" width="100%" />
 </p>
 
 <h1 align="center">

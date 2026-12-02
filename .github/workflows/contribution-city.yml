@@ -26,9 +26,9 @@ jobs:
         with:
           username: climp-hub
           token: ${{ secrets.GITHUB_TOKEN }}
-          theme: profile
-          layout: calendar
-          height-preset: standard
+          theme: cyberpunk
+          layout: floating-island
+          height-preset: tall
           height-mode: linear
           view-angle: low
           background: transparent
@@ -39,9 +39,9 @@ jobs:
         with:
           username: climp-hub
           token: ${{ secrets.GITHUB_TOKEN }}
-          theme: profile-light
-          layout: calendar
-          height-preset: standard
+          theme: neon-harbor
+          layout: floating-island
+          height-preset: tall
           height-mode: linear
           view-angle: low
           background: transparent

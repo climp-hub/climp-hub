@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="260" viewBox="0 0 260 260" role="img" aria-label="climp-hub profile badge">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1f6feb" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#2ea043" stop-opacity="0.18"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .card{fill:#0d1117;stroke:#30363d;stroke-width:1.5}
+    .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace}
+    .title{fill:#e6edf3;font-size:17px;font-weight:700}
+    .sub{fill:#58a6ff;font-size:12px}
+    .dim{fill:#7d8590;font-size:11px}
+    .ok{fill:#3fb950;font-size:11px;font-weight:700}
+    @media (prefers-color-scheme: light){
+      .card{fill:#f6f8fa;stroke:#d0d7de}
+      .title{fill:#1f2328}
+      .sub{fill:#0969da}
+      .dim{fill:#57606a}
+      .ok{fill:#1a7f37}
+    }
+  </style>
+  <rect class="card" x="1" y="1" width="258" height="258" rx="14"/>
+  <rect x="14" y="14" width="232" height="232" rx="10" fill="url(#g)"/>
+  <circle cx="130" cy="96" r="46" fill="#161b22" stroke="#388bfd" stroke-width="2"/>
+  <text x="130" y="112" font-size="46" text-anchor="middle">🕵️‍♂️</text>
+  <text x="130" y="168" class="mono title" text-anchor="middle">KANISHQ</text>
+  <text x="130" y="188" class="mono sub" text-anchor="middle">@climp-hub</text>
+  <line x1="40" y1="204" x2="220" y2="204" stroke="#30363d" stroke-width="1"/>
+  <text x="130" y="224" class="mono dim" text-anchor="middle">CYBERSECURITY // DIGITAL DETECTIVE</text>
+  <text x="130" y="240" class="mono ok" text-anchor="middle">● ACTIVE ON THM &amp; HTB</text>
+</svg>

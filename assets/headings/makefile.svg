@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="40" viewBox="0 0 880 40" role="img" aria-label="Makefile">
+  <style>
+    .l{stroke:#3d444d;stroke-width:1;fill:none}
+    .d{fill:#7d8590}.n{fill:#388bfd}
+    @media (prefers-color-scheme: light){.l{stroke:#d0d7de}.d{fill:#57606a}.n{fill:#0969da}}
+  </style>
+  <path d="M0,38.5 H2.0 M165.0,38.5 H880" class="l"/>
+  <path d="M2.0,38.5 V16 Q2.0,4 14.0,4 H153.0 Q165.0,4 165.0,16 V38.5" class="l"/>
+  <rect width="3" height="18" x="13" y="12" class="n" rx="1.5"/>
+  <text x="24" y="26" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="18" font-weight="700" xml:space="preserve"><tspan class="d">~/</tspan><tspan class="n">Makefile</tspan></text>
+</svg>

@@ -26,8 +26,8 @@ jobs:
         with:
           username: climp-hub
           token: ${{ secrets.CONTRIBUTIONS_TOKEN || secrets.GITHUB_TOKEN }}
-          theme: cyberpunk
-          layout: floating-island
+          theme: copper-forge
+          layout: dense-grid
           building-style: detailed
           height-preset: tall
           height-mode: sqrt

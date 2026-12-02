@@ -25,10 +25,12 @@ jobs:
         uses: partialHuman/contribution-city@96b08e073ca31d1eb96badeccb41a3044ed9d6bf # v1.3.0
         with:
           username: climp-hub
-          token: ${{ secrets.GITHUB_TOKEN }}
+          token: ${{ secrets.CONTRIBUTIONS_TOKEN || secrets.GITHUB_TOKEN }}
           theme: cyberpunk
           layout: floating-island
           building-style: detailed
+          height-preset: tall
+          height-mode: sqrt
           view-angle: isometric
           background: transparent-sky
           output: assets/contribution-city.svg

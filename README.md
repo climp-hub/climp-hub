@@ -170,7 +170,7 @@ Hierarchical autonomous agent orchestration framework with scoped execution and 
 </p>
 
 <p align="center">
-  <sub>Generated from live <code>climp-hub</code> GitHub contribution data via <a href="https://github.com/partialHuman/contribution-city"><code>partialHuman/contribution-city</code></a> (<code>v1.3.0</code> · <code>floating-island</code> · <code>detailed</code> · <code>isometric</code> · <code>transparent-sky</code>).</sub>
+  <sub>Generated from live <code>climp-hub</code> GitHub contribution data (including anonymous private contribution counts via <code>CONTRIBUTIONS_TOKEN</code> when configured) using <a href="https://github.com/partialHuman/contribution-city"><code>partialHuman/contribution-city</code></a> (<code>v1.3.0</code> · <code>floating-island</code> · <code>detailed</code> · <code>tall</code> · <code>isometric</code> · <code>transparent-sky</code>).</sub>
 </p>
 
 <details>

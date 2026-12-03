@@ -1,20 +1,20 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="880" height="140" viewBox="0 0 880 140" role="img" aria-labelledby="title desc">
   <title id="title">devnote.txt</title>
-  <desc id="desc">Curious enough to break it. Patient enough to understand it. Responsible enough to fix it.</desc>
+  <desc id="desc">A quiet desk, a mug of coffee, and too many open pcaps. Still learning, still breaking things responsibly.</desc>
   <style>
-    .l{stroke:#166534;stroke-width:1;fill:none}
+    .l{stroke:#1e293b;stroke-width:1;fill:none}
     .d{fill:#64748b}
-    .n{fill:#22c55e}
-    .e{fill:#06b6d4}
+    .n{fill:#38bdf8}
+    .e{fill:#fbbf24}
     .quote{fill:#cbd5e1}
-    .sig{fill:#00FF41}
-    .rule{stroke:#14532d;stroke-width:1}
+    .sig{fill:#4ade80}
+    .rule{stroke:#1e293b;stroke-width:1}
     .mono{font-family:'Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
     @media (prefers-color-scheme: light){
       .l{stroke:#cbd5e1}
       .d{fill:#475569}
-      .n{fill:#15803d}
-      .e{fill:#0e7490}
+      .n{fill:#0369a1}
+      .e{fill:#b45309}
       .quote{fill:#334155}
       .sig{fill:#15803d}
       .rule{stroke:#e2e8f0}
@@ -22,10 +22,10 @@
   </style>
   <rect x="0.5" y="24.5" width="879" height="115" rx="5" class="l"/>
   <path class="l" d="M1 58.5 H879"/>
-  <circle cx="18" cy="41.5" r="3.5" class="sig"/>
+  <circle cx="18" cy="41.5" r="3.5" class="e"/>
   <text x="30" y="47" class="mono" font-size="18" font-weight="700" xml:space="preserve"><tspan class="d">~/</tspan><tspan class="n">devnote</tspan><tspan class="e">.txt</tspan></text>
-  <text x="862" y="45" class="mono d" font-size="10" text-anchor="end">S3N5E // s3n5e.netlify.app</text>
+  <text x="862" y="45" class="mono d" font-size="10" text-anchor="end">kanishq // nfsu gandhinagar</text>
   <path d="M18 72 H862" class="rule"/>
-  <text x="20" y="96" class="mono quote" font-size="13.5">Not chasing exploits. Chasing understanding.</text>
+  <text x="20" y="96" class="mono quote" font-size="13.5">A quiet desk, a mug of coffee, and too many open pcaps.</text>
   <text x="20" y="116" class="mono sig" font-size="13">Curious enough to break it. Patient enough to understand it. Responsible enough to fix it.</text>
 </svg>

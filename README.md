@@ -1,138 +1,116 @@
-<!-- 1. S3N5E Hero Banner -->
+<!-- Hero Cover -->
 <p align="center">
-  <img src="assets/s3n5e-banner.png" alt="S3N5E — Offensive Security, AI Security, Digital Forensics" width="100%" />
+  <img src="assets/s3n5e-banner.png" alt="S3N5E — Cybersecurity Researcher & Engineer" width="100%" />
 </p>
 
-<h1 align="center"><code>S3N5E</code> // KANISHQ</h1>
+<h1 align="center">Hi, I'm Kanishq — online as <code>S3N5E</code></h1>
 
 <p align="center">
-  <b>Ethical Hacker &amp; Security Researcher</b> · <code>Offensive Security</code> · <code>AI Security</code> · <code>Digital Forensics</code><br>
-  <sub>M.Tech Cyber Security · National Forensic Sciences University (NFSU), Gandhinagar</sub>
+  <b>Cybersecurity Researcher &amp; Engineer</b> · M.Tech Cyber Security at NFSU, Gandhinagar<br>
+  <sub>Offensive Security · AI Security · Digital Forensics</sub>
 </p>
 
-<!-- 2. Terminal Boot Sequence -->
+<!-- Terminal Session -->
 <p align="center">
-  <img src="assets/terminal-boot.svg" width="100%" alt="s3n5e@terminal:~$ cat whoami.txt" />
+  <img src="assets/terminal-boot.svg" width="100%" alt="kanishq@s3n5e terminal session" />
 </p>
 
 <div align="center">
-  <img src="assets/headings/filesystem.svg" alt="s3n5e@terminal :: /root/workspace" width="100%" align="top" />
+  <img src="assets/headings/filesystem.svg" alt="~/s3n5e / field-notes" width="100%" align="top" />
 </div>
 
-<!-- 3. whoami -->
+<!-- whoami -->
 <details open>
 <summary><img src="assets/headings/whoami.svg" alt="whoami.yml" width="96%" align="middle" /></summary>
 
 <br>
 
-<table>
-<tr>
-<td width="270" align="center" valign="top">
-  <img src="assets/s3n5e-workstation-card.png" alt="S3N5E Forensic Workstation" width="260" />
-</td>
-<td valign="top">
+Most of my work happens late at night at a desk a lot like the banner above — one screen running packet captures or flight logs, the other open in a terminal, a mug of coffee nearby, and a half-finished hypothesis I'm trying to prove wrong.
 
-```yaml
-operator:
-  handle: S3N5E
-  name: KANISHQ
-  role: Cybersecurity Researcher & Engineer
-  affiliation: M.Tech Cyber Security — NFSU, Gandhinagar
-  focus:
-    - Offensive Security
-    - AI Security
-    - Digital Forensics
-```
+I got into cybersecurity because breaking things was fun. I stayed because understanding *why* they break — and how to prove it cleanly — turned out to be the real puzzle. Currently pursuing my **M.Tech in Cyber Security** at **National Forensic Sciences University (NFSU), Gandhinagar**, spending most of my time where **Offensive Security**, **AI Security**, and **Digital Forensics** overlap.
 
-> *Not chasing exploits. Chasing understanding. Every system is another opportunity to learn how it works, why it fails, and how to make it resilient.*
+> *Not chasing exploits. Chasing understanding.*
 >
 > *Curious enough to break it. Patient enough to understand it. Responsible enough to fix it.*
 
-**Nodes:** [s3n5e.netlify.app](https://s3n5e.netlify.app) · [ORCID](https://orcid.org/0009-0002-8493-0725) · [LinkedIn](https://www.linkedin.com/in/kanishq-290154214/) · [TryHackMe](https://tryhackme.com/p/S3N5E) · [Hack The Box](https://app.hackthebox.com/profile/1803320)
-
-</td>
-</tr>
-</table>
+You can also find my write-ups and notes over at [s3n5e.netlify.app](https://s3n5e.netlify.app), or connect on [LinkedIn](https://www.linkedin.com/in/kanishq-290154214/), [ORCID](https://orcid.org/0009-0002-8493-0725), [TryHackMe](https://tryhackme.com/p/S3N5E), and [Hack The Box](https://app.hackthebox.com/profile/1803320).
 
 </details>
 
-<!-- 4. security-arsenal -->
+<!-- security-arsenal -->
 <details>
 <summary><img src="assets/headings/security-arsenal.svg" alt="security-arsenal.txt" width="96%" align="middle" /></summary>
 
 <br>
 
-| Domain | Tooling &amp; Capabilities |
+Depending on whether I'm trying to break into a lab box, trace a rogue packet, or validate forensic evidence, this is usually what's running on my machine:
+
+| When I'm... | What I reach for |
 |---|---|
-| **Offensive Security &amp; AppSec** | `Burp Suite` · `Nmap` · `Metasploit` · `Hashcat` · `MITRE ATT&CK` · `OWASP Top 10` · `Red Teaming` |
-| **Digital Forensics &amp; Telemetry** | `Arkime` · `Wireshark` · `PCAP Analysis` · `UAV Flight Telemetry` · `Chain-of-Custody Modeling` · `CesiumJS` |
-| **AI Security &amp; Detection** | `Anomaly Detection` · `Explainable AI (XAI)` · `Detection Engineering` · `Multi-Agent Orchestration` · `LLM Guardrails` |
-| **Systems &amp; Code** | `Python` · `TypeScript` · `JavaScript` · `C / C++` · `Bash` · `Linux` · `ESP32` |
+| **Testing &amp; Breaking** | `Burp Suite` · `Nmap` · `Metasploit` · `Hashcat` · `MITRE ATT&CK` · `OWASP Top 10` |
+| **Investigating Traffic &amp; Logs** | `Arkime` · `Wireshark` · `PCAP analysis` · `UAV telemetry parsing` · `CesiumJS` |
+| **Working on AI &amp; Detection** | `Anomaly detection` · `Explainable AI (XAI)` · `Detection rules` · `Multi-agent workflows` |
+| **Writing Code &amp; Tinkering** | `Python` · `TypeScript` · `JavaScript` · `C / C++` · `Bash` · `Linux` · `ESP32` |
 
 </details>
 
-<!-- 5. engineering-projects -->
+<!-- engineering-projects -->
 <details>
 <summary><img src="assets/headings/engineering-projects.svg" alt="engineering-projects" width="96%" align="middle" /></summary>
 
 <br>
 
-> **Sanitized Disclosure:** The engineering systems below are private or unreleased prototypes. Architectural summaries are intentionally sanitized; no private source code or internal endpoints are exposed.
+A few things I've been building behind closed doors *(private/prototype builds — architectural summaries only, no source or internal endpoints)* alongside my public repositories:
 
-### `AgentLessSOC` · *Security Detection Prototype*
-Agentless network monitoring and security detection pipeline built to inspect traffic with zero endpoint footprint.
-- **Scope:** Agentless telemetry ingestion, HTTP attack detection, PCAP investigation, and **Arkime** session indexing.
+### `AgentLessSOC` · *Prototype*
+Endpoint agents are noisy, fragile, and often the first thing an attacker notices. I started building `AgentLessSOC` to see how much attack behavior can be caught purely off the wire — ingesting raw traffic without touching the host, inspecting HTTP anomalies, and indexing sessions into **Arkime** for fast PCAP investigation.
 ```text
-[Network Tap / PCAP] ──▶ [HTTP & Protocol Parsers] ──▶ [Detection Engine] ──▶ [Arkime Session Store & Triage]
+network tap / pcap ──▶ http & protocol parsers ──▶ detection engine ──▶ arkime & alert triage
 ```
 
-### `DroneParser / Project Parser` · *Forensic Engineering Prototype*
-Multi-vendor UAV telemetry parser designed for cryptographic evidence integrity and spatiotemporal analysis.
-- **Scope:** Multi-vendor flight log parsing, canonical forensic data models, chain-of-custody verification, anomaly detection, and 3D flight reconstruction with **CesiumJS**.
+### `DroneParser` (*Project Parser*) · *Forensic Prototype*
+Every drone vendor writes flight logs differently, and in digital forensics a single undocumented mutation breaks chain of custody. `DroneParser` normalizes multi-vendor UAV telemetry into a canonical forensic model with integrity verification, flags flight anomalies, and reconstructs the 3D flight path in **CesiumJS**.
 ```text
-[Vendor Flight Logs] ──▶ [Canonical Forensic Model + Integrity Hash] ──▶ [Anomaly Detector] ──▶ [CesiumJS 3D Replay]
+vendor flight logs ──▶ canonical model + integrity hash ──▶ anomaly checks ──▶ cesiumjs 3d replay
 ```
 
-### `AgentOnTheBeach` · *Multi-Agent Architecture Prototype*
-Hierarchical autonomous agent architecture with scoped delegation and human/supervisory verification gates.
-- **Scope:** Multi-tier autonomous agents, department-based delegation, LLM integrations, and supervisory review before execution.
+### `AgentOnTheBeach` · *Architecture Prototype*
+Single-prompt LLM agents tend to guess when they should verify. `AgentOnTheBeach` experiments with separating responsibilities across multi-tier autonomous agents — routing work to specialized department agents and forcing outputs through a supervisory review layer before anything moves forward.
 ```text
-[Task Ingress] ──▶ [Orchestrator Tier] ──▶ [Department Agents (LLM)] ──▶ [Supervisory Review Gate] ──▶ [Verified Output]
+task ingress ──▶ orchestrator ──▶ department agents (llm) ──▶ supervisory review ──▶ output
 ```
 
 ### Public Repositories
-| Repository | Focus | Stack |
+| Repository | What it is | Stack |
 |---|---|---|
-| [`climp-hub`](https://github.com/climp-hub/climp-hub) | S3N5E hacker workstation profile &amp; automated Contribution City | `Markdown` · `SVG` · `GitHub Actions` |
-| [`hash-identifier`](https://github.com/climp-hub/hash-identifier) | Cryptographic &amp; password hash format identification utility | `Python` |
-| [`CyberSecurity`](https://github.com/climp-hub/CyberSecurity) | Security scripts and defensive/offensive utilities | `Python` |
-| [`SecurityQuizWebApp`](https://github.com/climp-hub/SecurityQuizWebApp) | Web-based cybersecurity knowledge assessment application | `JavaScript` · `Web` |
+| [`climp-hub`](https://github.com/climp-hub/climp-hub) | This profile workspace and automated Contribution City setup | `Markdown` · `SVG` · `GitHub Actions` |
+| [`hash-identifier`](https://github.com/climp-hub/hash-identifier) | Small utility for identifying cryptographic and password hash formats | `Python` |
+| [`CyberSecurity`](https://github.com/climp-hub/CyberSecurity) | Security scripts and utilities collected along the way | `Python` |
+| [`SecurityQuizWebApp`](https://github.com/climp-hub/SecurityQuizWebApp) | Web app for practicing cybersecurity fundamentals | `JavaScript` · `Web` |
 
 </details>
 
-<!-- 6. research -->
+<!-- research -->
 <details>
 <summary><img src="assets/headings/research.svg" alt="research.bib" width="96%" align="middle" /></summary>
 
 <br>
 
-### AI-Powered Vulnerability Assessment · *ICISPD 2025*
-- **Focus:** Metadata-driven vulnerability assessment combining anomaly detection with **Explainable AI (XAI)** to produce transparent, auditable risk signals.
-- **Venue:** **ICISPD 2025**.
+The engineering builds usually feed straight back into research — trying to make security decisions less opaque and hardware trust less fragile:
 
-### SRAM PUF Research · *Hardware Security Research*
-- **Focus:** Evaluating **ESP32** SRAM power-up characteristics as a Physical Unclonable Function (PUF) for hardware authentication, measuring device uniqueness and repeatability.
-- **Affiliation:** National Forensic Sciences University (NFSU), Gandhinagar.
-
-- **Research Identifier:** [ORCID 0009-0002-8493-0725](https://orcid.org/0009-0002-8493-0725)
+- **AI-Powered Vulnerability Assessment** (*ICISPD 2025*) — Exploring metadata-driven vulnerability assessment that pairs anomaly detection with **Explainable AI (XAI)** so risk scores come with human-readable reasoning instead of black-box guesses.
+- **SRAM PUF Hardware Authentication** (*NFSU, Gandhinagar*) — Testing whether the natural power-up state of SRAM on off-the-shelf **ESP32** boards is unique and repeatable enough to act as a lightweight hardware fingerprint.
+- **Research Record:** [ORCID 0009-0002-8493-0725](https://orcid.org/0009-0002-8493-0725)
 
 </details>
 
-<!-- 7. credentials -->
+<!-- credentials -->
 <details>
 <summary><img src="assets/headings/credentials.svg" alt="credentials.pem" width="96%" align="middle" /></summary>
 
 <br>
+
+Milestones picked up along the path from curiosity to formal security engineering:
 
 | Certification | Issuer | Date |
 |---|---|---|
@@ -148,50 +126,54 @@ Hierarchical autonomous agent architecture with scoped delegation and human/supe
 
 </details>
 
-<!-- 8. labs -->
+<!-- labs -->
 <details>
 <summary><img src="assets/headings/labs.svg" alt="labs.ovpn" width="96%" align="middle" /></summary>
 
 <br>
 
-| Platform | Handle | Verified Practice Areas &amp; Milestones |
+Most of my practical instincts came from getting stuck in lab environments at 2 a.m. and refusing to read the walkthrough until I understood the protocol:
+
+| Platform | Profile | What I've worked through |
 |---|---|---|
-| **TryHackMe** | [`S3N5E`](https://tryhackme.com/p/S3N5E) | Web application hacking, Burp Suite, pentesting principles, hash cracking, Advent of Cyber 2024 |
+| **TryHackMe** | [`S3N5E`](https://tryhackme.com/p/S3N5E) | Web application hacking, Burp Suite, pentesting fundamentals, hash cracking, Advent of Cyber 2024 |
 | **Hack The Box** | [`1803320`](https://app.hackthebox.com/profile/1803320) | Seasonal labs (Season 8 Silver, Season 6 &amp; 8 Bronze), HTB Academy Broken Authentication &amp; Server-side Attacks |
 
 </details>
 
-<!-- 9. contribution-city -->
+<!-- contribution-city -->
 <details open>
 <summary><img src="assets/headings/contribution-city.svg" alt="contribution-city.svg" width="96%" align="middle" /></summary>
 
 <br>
+
+Outside the window in the cover banner sits a glowing citadel; down here, every commit — public or anonymous private activity — grows its own tower.
 
 <p align="center">
   <img src="assets/contribution-city.svg" alt="S3N5E GitHub Contribution City generated from climp-hub contribution data" width="100%" />
 </p>
 
 <p align="center">
-  <sub>Generated from live <code>climp-hub</code> GitHub contribution data (including anonymous private contribution counts via <code>CONTRIBUTIONS_TOKEN</code> when configured) using <a href="https://github.com/partialHuman/contribution-city"><code>partialHuman/contribution-city</code></a> (<code>v1.3.0</code> · <code>copper-forge</code> · <code>dense-grid</code> · <code>detailed</code> · <code>tall</code> · <code>isometric</code> · <code>transparent-sky</code>).</sub>
+  <sub>Built from real <code>climp-hub</code> GitHub activity via <a href="https://github.com/partialHuman/contribution-city"><code>partialHuman/contribution-city</code></a> (<code>v1.3.0</code> · <code>copper-forge</code> · <code>dense-grid</code> · <code>detailed</code> · <code>tall</code>).</sub>
 </p>
 
 <details>
-<summary><b>Decorative Workstation City Concept Artwork (Non-Data)</b></summary>
+<summary><b>Concept Artwork (Non-Data Illustration)</b></summary>
 
 <br>
 
 <p align="center">
-  <img src="assets/s3n5e-city-concept.png" alt="S3N5E decorative cyberpunk city concept artwork" width="100%" />
+  <img src="assets/s3n5e-city-concept.png" alt="Decorative night-city concept artwork" width="100%" />
 </p>
 <p align="center">
-  <sub>Decorative concept illustration only — does not represent live GitHub contribution metrics.</sub>
+  <sub>Decorative illustration only — not generated from GitHub contribution data.</sub>
 </p>
 
 </details>
 
 </details>
 
-<!-- 10. metrics -->
+<!-- metrics -->
 <details>
 <summary><img src="assets/headings/metrics.svg" alt="metrics.json" width="96%" align="middle" /></summary>
 
@@ -199,36 +181,38 @@ Hierarchical autonomous agent architecture with scoped delegation and human/supe
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=climp-hub&show_icons=true&bg_color=040705&border_color=166534&title_color=22c55e&icon_color=06b6d4&text_color=e2e8f0&ring_color=00FF41">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=climp-hub&show_icons=true&bg_color=ffffff&border_color=cbd5e1&title_color=15803d&icon_color=0e7490&text_color=0f172a&ring_color=15803d">
-    <img src="https://github-readme-stats.vercel.app/api?username=climp-hub&show_icons=true&bg_color=040705&border_color=166534&title_color=22c55e&icon_color=06b6d4&text_color=e2e8f0&ring_color=00FF41" alt="GitHub statistics" height="160" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=climp-hub&show_icons=true&bg_color=090d14&border_color=1e293b&title_color=38bdf8&icon_color=fbbf24&text_color=e2e8f0&ring_color=4ade80">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=climp-hub&show_icons=true&bg_color=ffffff&border_color=cbd5e1&title_color=0369a1&icon_color=b45309&text_color=0f172a&ring_color=15803d">
+    <img src="https://github-readme-stats.vercel.app/api?username=climp-hub&show_icons=true&bg_color=090d14&border_color=1e293b&title_color=38bdf8&icon_color=fbbf24&text_color=e2e8f0&ring_color=4ade80" alt="GitHub statistics" height="160" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=climp-hub&background=040705&border=166534&stroke=166534&ring=00FF41&fire=f59e0b&currStreakNum=e2e8f0&sideNums=22c55e&currStreakLabel=f59e0b&sideLabels=94a3b8&dates=64748b">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=climp-hub&background=ffffff&border=cbd5e1&stroke=cbd5e1&ring=15803d&fire=b45309&currStreakNum=0f172a&sideNums=15803d&currStreakLabel=b45309&sideLabels=475569&dates=64748b">
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=climp-hub&background=040705&border=166534&stroke=166534&ring=00FF41&fire=f59e0b&currStreakNum=e2e8f0&sideNums=22c55e&currStreakLabel=f59e0b&sideLabels=94a3b8&dates=64748b" alt="GitHub streak statistics" height="160" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=climp-hub&background=090d14&border=1e293b&stroke=1e293b&ring=38bdf8&fire=fbbf24&currStreakNum=e2e8f0&sideNums=4ade80&currStreakLabel=fbbf24&sideLabels=94a3b8&dates=64748b">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=climp-hub&background=ffffff&border=cbd5e1&stroke=cbd5e1&ring=0369a1&fire=b45309&currStreakNum=0f172a&sideNums=15803d&currStreakLabel=b45309&sideLabels=475569&dates=64748b">
+    <img src="https://github-readme-streak-stats.herokuapp.com/?user=climp-hub&background=090d14&border=1e293b&stroke=1e293b&ring=38bdf8&fire=fbbf24&currStreakNum=e2e8f0&sideNums=4ade80&currStreakLabel=fbbf24&sideLabels=94a3b8&dates=64748b" alt="GitHub streak statistics" height="160" />
   </picture>
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=climp-hub&layout=compact&langs_count=8&card_width=460&bg_color=040705&border_color=166534&title_color=22c55e&icon_color=06b6d4&text_color=e2e8f0&ring_color=00FF41">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=climp-hub&layout=compact&langs_count=8&card_width=460&bg_color=ffffff&border_color=cbd5e1&title_color=15803d&icon_color=0e7490&text_color=0f172a&ring_color=15803d">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=climp-hub&layout=compact&langs_count=8&card_width=460&bg_color=040705&border_color=166534&title_color=22c55e&icon_color=06b6d4&text_color=e2e8f0&ring_color=00FF41" alt="Most used languages" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=climp-hub&layout=compact&langs_count=8&card_width=460&bg_color=090d14&border_color=1e293b&title_color=38bdf8&icon_color=fbbf24&text_color=e2e8f0&ring_color=4ade80">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=climp-hub&layout=compact&langs_count=8&card_width=460&bg_color=ffffff&border_color=cbd5e1&title_color=0369a1&icon_color=b45309&text_color=0f172a&ring_color=15803d">
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=climp-hub&layout=compact&langs_count=8&card_width=460&bg_color=090d14&border_color=1e293b&title_color=38bdf8&icon_color=fbbf24&text_color=e2e8f0&ring_color=4ade80" alt="Most used languages" />
   </picture>
 </p>
 
 </details>
 
-<!-- 11. contact -->
+<!-- contact -->
 <details>
 <summary><img src="assets/headings/contact.svg" alt="contact.toml" width="96%" align="middle" /></summary>
 
 <br>
 
-| Endpoint | Address |
+If you want to talk digital forensics, packet detection, AI security, or why a lab box refused to pop a shell at 3 a.m., I'm around:
+
+| Where | Link |
 |---|---|
-| **Portfolio** | [s3n5e.netlify.app](https://s3n5e.netlify.app) |
+| **Portfolio &amp; Write-ups** | [s3n5e.netlify.app](https://s3n5e.netlify.app) |
 | **LinkedIn** | [linkedin.com/in/kanishq-290154214](https://www.linkedin.com/in/kanishq-290154214/) |
 | **ORCID** | [orcid.org/0009-0002-8493-0725](https://orcid.org/0009-0002-8493-0725) |
 | **TryHackMe** | [tryhackme.com/p/S3N5E](https://tryhackme.com/p/S3N5E) |
@@ -238,9 +222,9 @@ Hierarchical autonomous agent architecture with scoped delegation and human/supe
 </details>
 
 <div align="center">
-  <img src="assets/headings/filesystem-bottom.svg" alt="s3n5e@terminal :: /root/workspace" width="100%" />
+  <img src="assets/headings/filesystem-bottom.svg" alt="~/s3n5e / field-notes" width="100%" />
 </div>
 
 <div align="center">
-  <img src="assets/headings/devnote.svg" width="100%" alt="devnote.txt — S3N5E hacker ethos" />
+  <img src="assets/headings/devnote.svg" width="100%" alt="devnote.txt — Kanishq" />
 </div>

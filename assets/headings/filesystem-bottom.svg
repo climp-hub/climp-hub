@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="26" viewBox="0 0 880 26" role="img" aria-label="rounded bottom edge of terminal panel">
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="26" viewBox="0 0 880 26" role="img" aria-label="rounded bottom edge">
   <style>
-    .l{stroke:#166534;stroke-width:1;fill:none}
+    .l{stroke:#1e293b;stroke-width:1;fill:none}
     @media (prefers-color-scheme: light){.l{stroke:#cbd5e1}}
   </style>
   <path class="l" d="M0.5 0 V19.5 Q0.5 25 6 25 H874 Q879.5 25 879.5 19.5 V0"/>

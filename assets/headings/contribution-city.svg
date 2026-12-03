@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="880" height="40" viewBox="0 0 880 40" role="img" aria-label="contribution-city.svg">
   <style>
-    .l{stroke:#166534;stroke-width:1;fill:none}
-    .d{fill:#64748b}.n{fill:#22c55e}.e{fill:#f59e0b}
-    @media (prefers-color-scheme: light){.l{stroke:#cbd5e1}.d{fill:#475569}.n{fill:#15803d}.e{fill:#b45309}}
+    .l{stroke:#1e293b;stroke-width:1;fill:none}
+    .d{fill:#64748b}.n{fill:#38bdf8}.e{fill:#fbbf24}
+    @media (prefers-color-scheme: light){.l{stroke:#cbd5e1}.d{fill:#475569}.n{fill:#0369a1}.e{fill:#b45309}}
   </style>
   <path d="M0,38.5 H2.0 M315.0,38.5 H880" class="l"/>
   <path d="M2.0,38.5 V16 Q2.0,4 14.0,4 H303.0 Q315.0,4 315.0,16 V38.5" class="l"/>

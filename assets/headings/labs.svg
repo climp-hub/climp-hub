@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="880" height="40" viewBox="0 0 880 40" role="img" aria-label="labs.ovpn">
   <style>
-    .l{stroke:#164e63;stroke-width:1;fill:none}
-    .d{fill:#94a3b8}.n{fill:#22d3ee}.e{fill:#f59e0b}
-    @media (prefers-color-scheme: light){.l{stroke:#cbd5e1}.d{fill:#475569}.n{fill:#0e7490}.e{fill:#b45309}}
+    .l{stroke:#166534;stroke-width:1;fill:none}
+    .d{fill:#64748b}.n{fill:#22c55e}.e{fill:#f59e0b}
+    @media (prefers-color-scheme: light){.l{stroke:#cbd5e1}.d{fill:#475569}.n{fill:#15803d}.e{fill:#b45309}}
   </style>
   <path d="M0,38.5 H2.0 M185.0,38.5 H880" class="l"/>
   <path d="M2.0,38.5 V16 Q2.0,4 14.0,4 H173.0 Q185.0,4 185.0,16 V38.5" class="l"/>
   <rect width="3" height="18" x="13" y="12" class="n" rx="1.5"/>
-  <text x="24" y="26" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="18" font-weight="700" xml:space="preserve"><tspan class="d">~/</tspan><tspan class="n">labs</tspan><tspan class="e">.ovpn</tspan></text>
+  <text x="24" y="26" font-family="'Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="18" font-weight="700" xml:space="preserve"><tspan class="d">~/</tspan><tspan class="n">labs</tspan><tspan class="e">.ovpn</tspan></text>
 </svg>

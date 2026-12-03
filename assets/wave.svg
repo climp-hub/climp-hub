@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" aria-label="waving hand" role="img" viewBox="0 0 48 48">
-  <title>waving hand</title>
-  <g>
-    <animateTransform attributeName="transform" dur="2.4s" keyTimes="0;0.10;0.22;0.34;0.46;0.58;0.70;1" repeatCount="indefinite" type="rotate" values="0 24 40; 16 24 40; -10 24 40; 16 24 40; -10 24 40; 12 24 40; 0 24 40; 0 24 40"/>
-    <text x="24" y="38" font-family="'Apple Color Emoji','Segoe UI Emoji','Noto Color Emoji','Twemoji Mozilla',sans-serif" font-size="36" text-anchor="middle">👋</text>
-  </g>
-</svg>

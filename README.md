@@ -3,20 +3,20 @@
   <img src="assets/s3n5e-banner.png" alt="S3N5E — Offensive Security, AI Security, Digital Forensics" width="100%" />
 </p>
 
-<h1 align="center">Hi, I'm KANISHQ 👋</h1>
+<h1 align="center"><code>S3N5E</code> // KANISHQ</h1>
 
 <p align="center">
-  <code>S3N5E</code> · <b>Cybersecurity Researcher &amp; Engineer</b><br>
+  <b>Ethical Hacker &amp; Security Researcher</b> · <code>Offensive Security</code> · <code>AI Security</code> · <code>Digital Forensics</code><br>
   <sub>M.Tech Cyber Security · National Forensic Sciences University (NFSU), Gandhinagar</sub>
 </p>
 
 <!-- 2. Terminal Boot Sequence -->
 <p align="center">
-  <img src="assets/terminal-boot.svg" width="100%" alt="S3N5E workstation boot sequence" />
+  <img src="assets/terminal-boot.svg" width="100%" alt="s3n5e@terminal:~$ cat whoami.txt" />
 </p>
 
 <div align="center">
-  <img src="assets/headings/filesystem.svg" alt="S3N5E :: WORKSTATION" width="100%" align="top" />
+  <img src="assets/headings/filesystem.svg" alt="s3n5e@terminal :: /root/workspace" width="100%" align="top" />
 </div>
 
 <!-- 3. whoami -->
@@ -33,20 +33,22 @@
 <td valign="top">
 
 ```yaml
-identity:
+operator:
   handle: S3N5E
   name: KANISHQ
   role: Cybersecurity Researcher & Engineer
   affiliation: M.Tech Cyber Security — NFSU, Gandhinagar
-  specialisations:
+  focus:
     - Offensive Security
     - AI Security
     - Digital Forensics
 ```
 
-A cyber security enthusiast and researcher focused on adversarial testing, network detection engineering, UAV/digital forensics, and explainable AI for vulnerability analysis. I build forensic parsers, agentless monitoring pipelines, and multi-agent architectures grounded in evidence integrity and verifiable telemetry.
+> *Not chasing exploits. Chasing understanding. Every system is another opportunity to learn how it works, why it fails, and how to make it resilient.*
+>
+> *Curious enough to break it. Patient enough to understand it. Responsible enough to fix it.*
 
-**Primary Channels:** [Portfolio](https://s3n5e.netlify.app) · [ORCID](https://orcid.org/0009-0002-8493-0725) · [LinkedIn](https://www.linkedin.com/in/kanishq-290154214/) · [TryHackMe](https://tryhackme.com/p/S3N5E) · [Hack The Box](https://app.hackthebox.com/profile/1803320)
+**Nodes:** [s3n5e.netlify.app](https://s3n5e.netlify.app) · [ORCID](https://orcid.org/0009-0002-8493-0725) · [LinkedIn](https://www.linkedin.com/in/kanishq-290154214/) · [TryHackMe](https://tryhackme.com/p/S3N5E) · [Hack The Box](https://app.hackthebox.com/profile/1803320)
 
 </td>
 </tr>
@@ -60,12 +62,12 @@ A cyber security enthusiast and researcher focused on adversarial testing, netwo
 
 <br>
 
-| Domain | Technologies &amp; Tooling |
+| Domain | Tooling &amp; Capabilities |
 |---|---|
 | **Offensive Security &amp; AppSec** | `Burp Suite` · `Nmap` · `Metasploit` · `Hashcat` · `MITRE ATT&CK` · `OWASP Top 10` · `Red Teaming` |
 | **Digital Forensics &amp; Telemetry** | `Arkime` · `Wireshark` · `PCAP Analysis` · `UAV Flight Telemetry` · `Chain-of-Custody Modeling` · `CesiumJS` |
 | **AI Security &amp; Detection** | `Anomaly Detection` · `Explainable AI (XAI)` · `Detection Engineering` · `Multi-Agent Orchestration` · `LLM Guardrails` |
-| **Engineering &amp; Systems** | `Python` · `TypeScript` · `JavaScript` · `Node.js` · `C / C++` · `Bash` · `Linux` · `Three.js` · `ESP32` |
+| **Systems &amp; Code** | `Python` · `TypeScript` · `JavaScript` · `C / C++` · `Bash` · `Linux` · `ESP32` |
 
 </details>
 
@@ -75,34 +77,34 @@ A cyber security enthusiast and researcher focused on adversarial testing, netwo
 
 <br>
 
-> **Note:** Several research and security engineering systems below are private or unreleased prototypes. Architectural summaries are sanitized; no private source code or internal endpoints are exposed.
+> **Sanitized Disclosure:** The engineering systems below are private or unreleased prototypes. Architectural summaries are intentionally sanitized; no private source code or internal endpoints are exposed.
 
-### AgentLessSOC · *Security Engineering Prototype*
-Agentless network monitoring and security detection engineering pipeline designed to inspect traffic without endpoint agents.
-- **Capabilities:** Agentless network telemetry ingestion, HTTP attack detection, PCAP investigation, and **Arkime** session indexing.
+### `AgentLessSOC` · *Security Detection Prototype*
+Agentless network monitoring and security detection pipeline built to inspect traffic with zero endpoint footprint.
+- **Scope:** Agentless telemetry ingestion, HTTP attack detection, PCAP investigation, and **Arkime** session indexing.
 ```text
-[Network Tap / PCAP] ──▶ [HTTP & Protocol Parsers] ──▶ [Detection Rules Engine] ──▶ [Arkime Session Store & Triage]
+[Network Tap / PCAP] ──▶ [HTTP & Protocol Parsers] ──▶ [Detection Engine] ──▶ [Arkime Session Store & Triage]
 ```
 
-### DroneParser / Project Parser · *Forensic Engineering Prototype*
-Multi-vendor UAV telemetry parser built around evidence preservation and spatiotemporal verification.
-- **Capabilities:** Multi-vendor drone telemetry parsing, canonical forensic data models, cryptographic evidence integrity &amp; chain-of-custody tracking, flight anomaly detection, and 3D flight path reconstruction using **CesiumJS**.
+### `DroneParser / Project Parser` · *Forensic Engineering Prototype*
+Multi-vendor UAV telemetry parser designed for cryptographic evidence integrity and spatiotemporal analysis.
+- **Scope:** Multi-vendor flight log parsing, canonical forensic data models, chain-of-custody verification, anomaly detection, and 3D flight reconstruction with **CesiumJS**.
 ```text
 [Vendor Flight Logs] ──▶ [Canonical Forensic Model + Integrity Hash] ──▶ [Anomaly Detector] ──▶ [CesiumJS 3D Replay]
 ```
 
-### AgentOnTheBeach · *Multi-Agent Architecture Prototype*
-Hierarchical autonomous agent orchestration framework with scoped execution and oversight.
-- **Capabilities:** Multi-tier autonomous agents, department-based task delegation, LLM integrations, and a supervisory review architecture before final action or output release.
+### `AgentOnTheBeach` · *Multi-Agent Architecture Prototype*
+Hierarchical autonomous agent architecture with scoped delegation and human/supervisory verification gates.
+- **Scope:** Multi-tier autonomous agents, department-based delegation, LLM integrations, and supervisory review before execution.
 ```text
 [Task Ingress] ──▶ [Orchestrator Tier] ──▶ [Department Agents (LLM)] ──▶ [Supervisory Review Gate] ──▶ [Verified Output]
 ```
 
-### Public Open-Source Repositories
+### Public Repositories
 | Repository | Focus | Stack |
 |---|---|---|
-| [`climp-hub`](https://github.com/climp-hub/climp-hub) | S3N5E GitHub profile workstation &amp; telemetry visualization | `Markdown` · `SVG` · `GitHub Actions` |
-| [`hash-identifier`](https://github.com/climp-hub/hash-identifier) | Utility for identifying cryptographic and password hash formats | `Python` |
+| [`climp-hub`](https://github.com/climp-hub/climp-hub) | S3N5E hacker workstation profile &amp; automated Contribution City | `Markdown` · `SVG` · `GitHub Actions` |
+| [`hash-identifier`](https://github.com/climp-hub/hash-identifier) | Cryptographic &amp; password hash format identification utility | `Python` |
 | [`CyberSecurity`](https://github.com/climp-hub/CyberSecurity) | Security scripts and defensive/offensive utilities | `Python` |
 | [`SecurityQuizWebApp`](https://github.com/climp-hub/SecurityQuizWebApp) | Web-based cybersecurity knowledge assessment application | `JavaScript` · `Web` |
 
@@ -115,14 +117,14 @@ Hierarchical autonomous agent orchestration framework with scoped execution and 
 <br>
 
 ### AI-Powered Vulnerability Assessment · *ICISPD 2025*
-- **Focus:** Metadata-driven vulnerability assessment combining anomaly detection and **Explainable AI (XAI)** to surface interpretable risk signals without opaque black-box scoring.
-- **Status:** Conference research presented at **ICISPD 2025**.
+- **Focus:** Metadata-driven vulnerability assessment combining anomaly detection with **Explainable AI (XAI)** to produce transparent, auditable risk signals.
+- **Venue:** **ICISPD 2025**.
 
-### SRAM PUF Research · *Hardware Authentication Research*
-- **Focus:** Investigating **ESP32** SRAM startup characteristics as a Physical Unclonable Function (PUF) for lightweight hardware authentication, evaluating intra-device repeatability and inter-device uniqueness.
-- **Status:** Ongoing academic hardware security research at **NFSU, Gandhinagar**.
+### SRAM PUF Research · *Hardware Security Research*
+- **Focus:** Evaluating **ESP32** SRAM power-up characteristics as a Physical Unclonable Function (PUF) for hardware authentication, measuring device uniqueness and repeatability.
+- **Affiliation:** National Forensic Sciences University (NFSU), Gandhinagar.
 
-- **Research Profile:** [ORCID 0009-0002-8493-0725](https://orcid.org/0009-0002-8493-0725)
+- **Research Identifier:** [ORCID 0009-0002-8493-0725](https://orcid.org/0009-0002-8493-0725)
 
 </details>
 
@@ -152,10 +154,10 @@ Hierarchical autonomous agent orchestration framework with scoped execution and 
 
 <br>
 
-| Platform | Handle / Profile | Verified Practice Areas &amp; Milestones |
+| Platform | Handle | Verified Practice Areas &amp; Milestones |
 |---|---|---|
 | **TryHackMe** | [`S3N5E`](https://tryhackme.com/p/S3N5E) | Web application hacking, Burp Suite, pentesting principles, hash cracking, Advent of Cyber 2024 |
-| **Hack The Box** | [`Profile #1803320`](https://app.hackthebox.com/profile/1803320) | Seasonal labs (Season 8 Silver, Season 6 &amp; 8 Bronze), HTB Academy Broken Authentication &amp; Server-side Attacks |
+| **Hack The Box** | [`1803320`](https://app.hackthebox.com/profile/1803320) | Seasonal labs (Season 8 Silver, Season 6 &amp; 8 Bronze), HTB Academy Broken Authentication &amp; Server-side Attacks |
 
 </details>
 
@@ -182,7 +184,7 @@ Hierarchical autonomous agent orchestration framework with scoped execution and 
   <img src="assets/s3n5e-city-concept.png" alt="S3N5E decorative cyberpunk city concept artwork" width="100%" />
 </p>
 <p align="center">
-  <sub>Decorative cyberpunk concept illustration only — does not represent live GitHub contribution metrics.</sub>
+  <sub>Decorative concept illustration only — does not represent live GitHub contribution metrics.</sub>
 </p>
 
 </details>
@@ -197,22 +199,22 @@ Hierarchical autonomous agent orchestration framework with scoped execution and 
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=climp-hub&show_icons=true&bg_color=050811&border_color=164e63&title_color=22d3ee&icon_color=14b8a6&text_color=e2e8f0&ring_color=06b6d4">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=climp-hub&show_icons=true&bg_color=ffffff&border_color=cbd5e1&title_color=0e7490&icon_color=0f766e&text_color=0f172a&ring_color=0e7490">
-    <img src="https://github-readme-stats.vercel.app/api?username=climp-hub&show_icons=true&bg_color=050811&border_color=164e63&title_color=22d3ee&icon_color=14b8a6&text_color=e2e8f0&ring_color=06b6d4" alt="GitHub statistics" height="160" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=climp-hub&show_icons=true&bg_color=040705&border_color=166534&title_color=22c55e&icon_color=06b6d4&text_color=e2e8f0&ring_color=00FF41">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=climp-hub&show_icons=true&bg_color=ffffff&border_color=cbd5e1&title_color=15803d&icon_color=0e7490&text_color=0f172a&ring_color=15803d">
+    <img src="https://github-readme-stats.vercel.app/api?username=climp-hub&show_icons=true&bg_color=040705&border_color=166534&title_color=22c55e&icon_color=06b6d4&text_color=e2e8f0&ring_color=00FF41" alt="GitHub statistics" height="160" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=climp-hub&background=050811&border=164e63&stroke=164e63&ring=06b6d4&fire=f59e0b&currStreakNum=e2e8f0&sideNums=22d3ee&currStreakLabel=f59e0b&sideLabels=94a3b8&dates=64748b">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=climp-hub&background=ffffff&border=cbd5e1&stroke=cbd5e1&ring=0e7490&fire=b45309&currStreakNum=0f172a&sideNums=0e7490&currStreakLabel=b45309&sideLabels=475569&dates=64748b">
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=climp-hub&background=050811&border=164e63&stroke=164e63&ring=06b6d4&fire=f59e0b&currStreakNum=e2e8f0&sideNums=22d3ee&currStreakLabel=f59e0b&sideLabels=94a3b8&dates=64748b" alt="GitHub streak statistics" height="160" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=climp-hub&background=040705&border=166534&stroke=166534&ring=00FF41&fire=f59e0b&currStreakNum=e2e8f0&sideNums=22c55e&currStreakLabel=f59e0b&sideLabels=94a3b8&dates=64748b">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=climp-hub&background=ffffff&border=cbd5e1&stroke=cbd5e1&ring=15803d&fire=b45309&currStreakNum=0f172a&sideNums=15803d&currStreakLabel=b45309&sideLabels=475569&dates=64748b">
+    <img src="https://github-readme-streak-stats.herokuapp.com/?user=climp-hub&background=040705&border=166534&stroke=166534&ring=00FF41&fire=f59e0b&currStreakNum=e2e8f0&sideNums=22c55e&currStreakLabel=f59e0b&sideLabels=94a3b8&dates=64748b" alt="GitHub streak statistics" height="160" />
   </picture>
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=climp-hub&layout=compact&langs_count=8&card_width=460&bg_color=050811&border_color=164e63&title_color=22d3ee&icon_color=14b8a6&text_color=e2e8f0&ring_color=06b6d4">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=climp-hub&layout=compact&langs_count=8&card_width=460&bg_color=ffffff&border_color=cbd5e1&title_color=0e7490&icon_color=0f766e&text_color=0f172a&ring_color=0e7490">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=climp-hub&layout=compact&langs_count=8&card_width=460&bg_color=050811&border_color=164e63&title_color=22d3ee&icon_color=14b8a6&text_color=e2e8f0&ring_color=06b6d4" alt="Most used languages" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=climp-hub&layout=compact&langs_count=8&card_width=460&bg_color=040705&border_color=166534&title_color=22c55e&icon_color=06b6d4&text_color=e2e8f0&ring_color=00FF41">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=climp-hub&layout=compact&langs_count=8&card_width=460&bg_color=ffffff&border_color=cbd5e1&title_color=15803d&icon_color=0e7490&text_color=0f172a&ring_color=15803d">
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=climp-hub&layout=compact&langs_count=8&card_width=460&bg_color=040705&border_color=166534&title_color=22c55e&icon_color=06b6d4&text_color=e2e8f0&ring_color=00FF41" alt="Most used languages" />
   </picture>
 </p>
 
@@ -224,7 +226,7 @@ Hierarchical autonomous agent orchestration framework with scoped execution and 
 
 <br>
 
-| Channel | Link |
+| Endpoint | Address |
 |---|---|
 | **Portfolio** | [s3n5e.netlify.app](https://s3n5e.netlify.app) |
 | **LinkedIn** | [linkedin.com/in/kanishq-290154214](https://www.linkedin.com/in/kanishq-290154214/) |
@@ -236,9 +238,9 @@ Hierarchical autonomous agent orchestration framework with scoped execution and 
 </details>
 
 <div align="center">
-  <img src="assets/headings/filesystem-bottom.svg" alt="S3N5E :: WORKSTATION" width="100%" />
+  <img src="assets/headings/filesystem-bottom.svg" alt="s3n5e@terminal :: /root/workspace" width="100%" />
 </div>
 
 <div align="center">
-  <img src="assets/headings/devnote.svg" width="100%" alt="devnote.txt — S3N5E researcher note" />
+  <img src="assets/headings/devnote.svg" width="100%" alt="devnote.txt — S3N5E hacker ethos" />
 </div>

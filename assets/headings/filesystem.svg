@@ -1,28 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="88" viewBox="0 0 880 88" role="img" aria-label="S3N5E :: FORENSIC WORKSTATION - research and engineering filesystem - online">
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="88" viewBox="0 0 880 88" role="img" aria-label="S3N5E :: TERMINAL - offensive security, ai security, digital forensics - online">
   <style>
-    .l{stroke:#164e63;stroke-width:1;fill:none}
-    .m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace}
+    .l{stroke:#166534;stroke-width:1;fill:none}
+    .m{font-family:'Fira Code','JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
     .t{font-size:18px;font-weight:700}
-    .s{font-size:12px;letter-spacing:.6px}
-    .o{font-size:13px;font-weight:700}
+    .s{font-size:11.5px;letter-spacing:.7px}
+    .o{font-size:12.5px;font-weight:700}
     .a{fill:#f59e0b}
-    .c{fill:#22d3ee}
-    .k{fill:#14b8a6}
+    .c{fill:#22c55e}
+    .k{fill:#06b6d4}
     .sub{fill:#94a3b8}
-    .fo{fill:#06b6d4}
-    .ob{fill:#14b8a6;fill-opacity:.14;stroke:#14b8a6;stroke-opacity:.65}
-    .dot{fill:#22d3ee}
+    .fo{fill:#22c55e}
+    .ob{fill:#22c55e;fill-opacity:.12;stroke:#22c55e;stroke-opacity:.6}
+    .dot{fill:#00FF41}
     .ot{fill:#e2e8f0}
     @media (prefers-color-scheme: light){
       .l{stroke:#cbd5e1}
       .a{fill:#b45309}
-      .c{fill:#0e7490}
-      .k{fill:#0f766e}
+      .c{fill:#15803d}
+      .k{fill:#0e7490}
       .sub{fill:#475569}
-      .fo{fill:#0e7490}
-      .dot{fill:#0f766e}
+      .fo{fill:#15803d}
+      .dot{fill:#15803d}
       .ot{fill:#0f172a}
-      .ob{stroke:#0f766e}
+      .ob{stroke:#15803d}
     }
   </style>
   <path class="l" d="M1,65.5 V12 Q1,1 12,1 H868 Q879,1 879,12 V65.5"/>
@@ -30,12 +30,12 @@
   <path class="l" d="M1,65.5 V88 M879,65.5 V88"/>
   <g transform="translate(26,17)">
     <path class="fo" d="M0,5 Q0,1 4,1 H13 L17,5.5 H34 Q38,5.5 38,9.5 V28 Q38,32 34,32 H4 Q0,32 0,28 Z"/>
-    <path d="M0,12 H38" stroke="#000" stroke-opacity=".35" stroke-width="1.5" fill="none"/>
+    <path d="M0,12 H38" stroke="#000" stroke-opacity=".4" stroke-width="1.5" fill="none"/>
     <rect x="31" y="14" width="3" height="11" rx="1" fill="#000" fill-opacity=".45"/>
   </g>
   <path class="l" d="M80,13 V53"/>
-  <text class="m t" x="96" y="31" xml:space="preserve"><tspan class="a">S3N5E</tspan><tspan class="k"> :: </tspan><tspan class="c">WORKSTATION</tspan></text>
-  <text class="m s sub" x="96" y="50">CYBERSECURITY RESEARCH &amp; ENGINEERING ARCHIVE</text>
+  <text class="m t" x="96" y="31" xml:space="preserve"><tspan class="a">s3n5e@terminal</tspan><tspan class="k"> :: </tspan><tspan class="c">/root/workspace</tspan></text>
+  <text class="m s sub" x="96" y="50">OFFENSIVE SECURITY · AI SECURITY · DIGITAL FORENSICS</text>
   <rect class="ob" x="789.5" y="20.5" width="78" height="25" rx="4"/>
   <circle class="dot" cx="803" cy="33" r="4"/>
   <text class="m o ot" x="813" y="38">ONLINE</text>

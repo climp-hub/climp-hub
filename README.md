@@ -24,30 +24,6 @@
   <a href="https://scholar.google.com/citations?user=QVg4ceQAAAAJ&amp;hl=en"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/bento/links/scholar-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/bento/links/scholar-light.svg"><img src="assets/bento/links/scholar-dark.svg" alt="Google Scholar — Publications &amp; citations" width="49%"></picture></a>
 </p>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/bento/intro-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/bento/intro-light.svg" />
-    <img src="assets/bento/intro-dark.svg" alt="Cybersecurity Researcher and Engineer focusing on offensive security, AI security, and digital forensics. M.Tech Cyber Security at NFSU, Gandhinagar." width="100%" />
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/bento/builds-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/bento/builds-light.svg" />
-    <img src="assets/bento/builds-dark.svg" alt="AgentLessSOC, DroneParser, AgentOnTheBeach (private prototypes), ICISPD 2025 AI-powered vulnerability assessment (XAI), and ESP32 SRAM PUF research." width="100%" />
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/bento/journey-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/bento/journey-light.svg" />
-    <img src="assets/bento/journey-dark.svg" alt="Certifications and milestones from 2022 to 2026, TryHackMe and Hack The Box profiles, and security tools." width="100%" />
-  </picture>
-</p>
-
 ### Contribution City
 
 <p align="center">

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="214" viewBox="0 0 840 214" role="img" aria-labelledby="t d">
+  <title id="t">Kanishq (S3N5E) — intro and current focus</title>
+  <desc id="d">Night shift in Gandhinagar. Working across PCAPs and HTTP detection, drone flight log forensics, explainable vulnerability assessment, and ESP32 SRAM PUF experiments.</desc>
+  <!-- Left card: human note -->
+  <rect x="0.5" y="0.5" width="505" height="213" rx="14" fill="#11161f" stroke="#242d3d" stroke-width="1"/>
+  <text x="26" y="34" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#728095">kanishq@s3n5e</text>
+  <text x="26" y="68" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="21" font-weight="700" letter-spacing="-0.3" fill="#e6edf3">Night shift, Gandhinagar.</text>
+  <text x="26" y="99" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#a4b0be">Breaking things was what got me into security.</text>
+  <text x="26" y="121" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#a4b0be">Figuring out why they break — and proving it cleanly —</text>
+  <text x="26" y="143" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#a4b0be">is what kept me here.</text>
+  <line x1="26" y1="164" x2="480" y2="164" stroke="#1d2533" stroke-width="1"/>
+  <text x="26" y="191" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#f2b857">"passionate about security... therapy was too expensive."</text>
+
+  <!-- Right card: what's open on the desk -->
+  <rect x="519.5" y="0.5" width="320" height="213" rx="14" fill="#11161f" stroke="#242d3d" stroke-width="1"/>
+  <text x="544" y="34" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#728095">on the desk</text>
+  <circle cx="810" cy="30" r="3.5" fill="#56d38b"/>
+
+  <circle cx="548" cy="64" r="3.5" fill="#5cc8ff"/>
+  <text x="562" y="68.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13.5" fill="#e6edf3">PCAPs &amp; HTTP detection</text>
+
+  <circle cx="548" cy="91" r="3.5" fill="#f2b857"/>
+  <text x="562" y="95.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13.5" fill="#e6edf3">Drone flight log forensics</text>
+
+  <circle cx="548" cy="118" r="3.5" fill="#56d38b"/>
+  <text x="562" y="122.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13.5" fill="#e6edf3">Explainable vuln assessment</text>
+
+  <circle cx="548" cy="145" r="3.5" fill="#e58aa8"/>
+  <text x="562" y="149.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13.5" fill="#e6edf3">ESP32 SRAM PUF bench</text>
+
+  <line x1="544" y1="164" x2="814" y2="164" stroke="#1d2533" stroke-width="1"/>
+  <text x="544" y="191" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#728095">python · ts · c/c++ · bash · linux</text>
+</svg>

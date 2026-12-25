@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="260" viewBox="0 0 840 260" role="img" aria-labelledby="t d">
+  <title id="t">Timeline, labs, and usual tools</title>
+  <desc id="d">Timeline from 2022 MTA Python to 2026 CRTA and M.Tech Cyber Security at NFSU, plus TryHackMe, Hack The Box, and daily security tools.</desc>
+  <!-- Left tall card: 2022 -> 2026 timeline -->
+  <rect x="0.5" y="0.5" width="488" height="259" rx="14" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+  <text x="26" y="34" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#667085">timeline · 2022 → 2026</text>
+  <text x="462" y="34" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#667085">9 certs</text>
+  <line x1="94" y1="76" x2="94" y2="214" stroke="#d0d7de" stroke-width="1.8"/>
+  <text x="78" y="80" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" fill="#1a7f37">2026</text>
+  <circle cx="94" cy="76" r="5.5" fill="#1a7f37"/>
+  <circle cx="94" cy="76" r="2" fill="#f6f8fa"/>
+  <text x="114" y="80.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2328">CRTA · M.Tech Cyber Security, NFSU</text>
+  <text x="78" y="126" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" fill="#0969da">2025</text>
+  <circle cx="94" cy="122" r="5.5" fill="#0969da"/>
+  <circle cx="94" cy="122" r="2" fill="#f6f8fa"/>
+  <text x="114" y="126.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2328">PT1 · eJPT · ICISPD 2025</text>
+  <text x="78" y="172" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" fill="#9a6700">2024</text>
+  <circle cx="94" cy="168" r="5.5" fill="#9a6700"/>
+  <circle cx="94" cy="168" r="2" fill="#f6f8fa"/>
+  <text x="114" y="172.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2328">CEH Master · CAP · Practical · CEH · CC</text>
+  <text x="78" y="218" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" fill="#bf3989">2022</text>
+  <circle cx="94" cy="214" r="5.5" fill="#bf3989"/>
+  <circle cx="94" cy="214" r="2" fill="#f6f8fa"/>
+  <text x="114" y="218.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2328">MTA Python — where this started</text>
+
+  <!-- Right top mini-tile: labs -->
+  <rect x="502.5" y="0.5" width="337" height="136" rx="14" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+  <text x="527" y="31" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#667085">labs</text>
+  <text x="527" y="59" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#1f2328">TryHackMe · S3N5E</text>
+  <text x="527" y="77" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.5" fill="#4b5563">Web sec, Burp, hash cracking, AoC 2024</text>
+  <text x="527" y="103" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#1f2328">Hack The Box · #1803320</text>
+  <text x="527" y="121" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.5" fill="#4b5563">Season 8 Silver · S6/S8 Bronze · Academy</text>
+
+  <!-- Right bottom mini-tile: tools -->
+  <rect x="502.5" y="150.5" width="337" height="109" rx="14" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+  <text x="527" y="175" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#667085">usual tools</text>
+  <rect x="527" y="187" width="46" height="24" rx="6" fill="#eef2f6" stroke="#d0d7de" stroke-width="1"/>
+  <text x="550.0" y="203.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#4b5563">burp</text>
+  <rect x="581" y="187" width="46" height="24" rx="6" fill="#eef2f6" stroke="#d0d7de" stroke-width="1"/>
+  <text x="604.0" y="203.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#4b5563">nmap</text>
+  <rect x="635" y="187" width="78" height="24" rx="6" fill="#eef2f6" stroke="#d0d7de" stroke-width="1"/>
+  <text x="674.0" y="203.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#4b5563">wireshark</text>
+  <rect x="721" y="187" width="58" height="24" rx="6" fill="#eef2f6" stroke="#d0d7de" stroke-width="1"/>
+  <text x="750.0" y="203.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#4b5563">arkime</text>
+  <rect x="527" y="219" width="65" height="24" rx="6" fill="#eef2f6" stroke="#d0d7de" stroke-width="1"/>
+  <text x="559.5" y="235.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#4b5563">hashcat</text>
+  <rect x="600" y="219" width="71" height="24" rx="6" fill="#eef2f6" stroke="#d0d7de" stroke-width="1"/>
+  <text x="635.5" y="235.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#4b5563">cesiumjs</text>
+  <rect x="679" y="219" width="51" height="24" rx="6" fill="#eef2f6" stroke="#d0d7de" stroke-width="1"/>
+  <text x="704.5" y="235.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#4b5563">esp32</text>
+  <rect x="738" y="219" width="51" height="24" rx="6" fill="#eef2f6" stroke="#d0d7de" stroke-width="1"/>
+  <text x="763.5" y="235.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#4b5563">linux</text>
+
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="216" viewBox="0 0 240 216" role="img" aria-labelledby="t d">
+  <title id="t">Credly — s3n5e</title>
+  <desc id="d">Credly verified digital credentials for s3n5e.</desc>
+  <defs>
+    <clipPath id="clipCR"><rect x="1" y="1" width="238" height="214" rx="15"/></clipPath>
+    <radialGradient id="crRad" cx="72%" cy="100%" r="76%">
+      <stop offset="0%" stop-color="#f97316" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#f97316" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="0.75" y="0.75" width="238.5" height="214.5" rx="16" fill="#0b0e12" stroke="#262d36" stroke-width="1.2"/>
+  <g clip-path="url(#clipCR)">
+    <rect x="0" y="0" width="240" height="216" fill="url(#crRad)"/>
+    <polygon points="150,184 214,200 150,218 86,200" fill="#f97316" fill-opacity="0.09" stroke="#f97316" stroke-opacity="0.30" stroke-width="1.2"/>
+    <polygon points="150,168 214,184 150,202 86,184" fill="#f97316" fill-opacity="0.13" stroke="#f97316" stroke-opacity="0.44" stroke-width="1.2"/>
+    <polygon points="150,152 214,168 150,186 86,168" fill="#f97316" fill-opacity="0.17" stroke="#f97316" stroke-opacity="0.58" stroke-width="1.2"/>
+    <text x="24" y="51" font-family="Georgia, 'Times New Roman', serif" font-size="25" font-weight="700" font-style="italic" fill="#f97316" letter-spacing="-0.6">Credly</text>
+    <text x="24" y="96" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#f0f6fc">Credly</text>
+    <text x="24" y="118" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13.5" fill="#9aa4b2">Credentials</text>
+  <g transform="translate(206, 26)" fill="none" stroke="#8b949e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M2 10L10 2M4 2h6v6"/>
+  </g>
+  </g>
+</svg>

@@ -6,10 +6,22 @@
 
 <p align="center">
   <a href="https://s3n5e.netlify.app">s3n5e.netlify.app</a> ·
-  <a href="https://orcid.org/0009-0002-8493-0725">ORCID</a> ·
-  <a href="https://www.linkedin.com/in/kanishq-290154214/">LinkedIn</a> ·
   <a href="https://tryhackme.com/p/S3N5E">TryHackMe</a> ·
   <a href="https://app.hackthebox.com/profile/1803320">Hack The Box</a>
+</p>
+
+<!-- Clickable Bento Links: Row 1 -->
+<p align="center">
+  <a href="https://github.com/climp-hub"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/bento/links/github-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/bento/links/github-light.svg"><img src="assets/bento/links/github-dark.svg" alt="GitHub — climp-hub (460 contributions)" width="49%"></picture></a>
+  <a href="https://www.linkedin.com/in/kanishq-290154214/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/bento/links/linkedin-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/bento/links/linkedin-light.svg"><img src="assets/bento/links/linkedin-dark.svg" alt="LinkedIn — Kanishq" width="24%"></picture></a>
+  <a href="https://x.com/kanishq5054"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/bento/links/x-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/bento/links/x-light.svg"><img src="assets/bento/links/x-dark.svg" alt="X — @kanishq5054" width="24%"></picture></a>
+</p>
+
+<!-- Clickable Bento Links: Row 2 -->
+<p align="center">
+  <a href="https://orcid.org/0009-0002-8493-0725"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/bento/links/orcid-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/bento/links/orcid-light.svg"><img src="assets/bento/links/orcid-dark.svg" alt="ORCID — Researcher ID 0009-0002-8493-0725" width="24%"></picture></a>
+  <a href="https://www.credly.com/users/s3n5e"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/bento/links/credly-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/bento/links/credly-light.svg"><img src="assets/bento/links/credly-dark.svg" alt="Credly — Credentials" width="24%"></picture></a>
+  <a href="https://scholar.google.com/citations?user=QVg4ceQAAAAJ&amp;hl=en"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/bento/links/scholar-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/bento/links/scholar-light.svg"><img src="assets/bento/links/scholar-dark.svg" alt="Google Scholar — Publications &amp; citations" width="49%"></picture></a>
 </p>
 
 <p align="center">
@@ -36,6 +48,12 @@
   </picture>
 </p>
 
+### Contribution City
+
+<p align="center">
+  <img src="assets/contribution-city.svg" alt="Contribution City generated from climp-hub GitHub contribution data" width="100%" />
+</p>
+
 ### Public Repositories
 
 | Repo | Description | Language |
@@ -60,20 +78,5 @@
 | **Certified Ethical Hacker (CEH)** | EC-Council | 2024-10-15 |
 | **Certified in Cybersecurity (CC)** | ISC² | 2024-02-03 |
 | **MTA: Introduction to Programming Using Python** | Microsoft | 2022-01-08 |
-
-</details>
-
-<details>
-<summary>Contribution City</summary>
-
-<br>
-
-<p align="center">
-  <img src="assets/contribution-city.svg" alt="Contribution City generated from climp-hub GitHub contribution data" width="100%" />
-</p>
-
-<p align="center">
-  <sub>Generated via <a href="https://github.com/partialHuman/contribution-city"><code>partialHuman/contribution-city</code></a>.</sub>
-</p>
 
 </details>

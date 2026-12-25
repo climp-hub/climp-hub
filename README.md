@@ -5,14 +5,13 @@
 <h2 align="center">Kanishq · <code>S3N5E</code></h2>
 
 <p align="center">
-  <a href="https://s3n5e.netlify.app">s3n5e.netlify.app</a> ·
   <a href="https://tryhackme.com/p/S3N5E">TryHackMe</a> ·
   <a href="https://app.hackthebox.com/profile/1803320">Hack The Box</a>
 </p>
 
 <!-- Clickable Bento Links: Row 1 -->
 <p align="center">
-  <a href="https://github.com/climp-hub"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/bento/links/github-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/bento/links/github-light.svg"><img src="assets/bento/links/github-dark.svg" alt="GitHub — climp-hub (460 contributions)" width="49%"></picture></a>
+  <a href="https://s3n5e.netlify.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/bento/links/portfolio-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/bento/links/portfolio-light.svg"><img src="assets/bento/links/portfolio-dark.svg" alt="Portfolio — s3n5e.netlify.app" width="49%"></picture></a>
   <a href="https://www.linkedin.com/in/kanishq-290154214/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/bento/links/linkedin-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/bento/links/linkedin-light.svg"><img src="assets/bento/links/linkedin-dark.svg" alt="LinkedIn — Kanishq" width="24%"></picture></a>
   <a href="https://x.com/kanishq5054"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/bento/links/x-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/bento/links/x-light.svg"><img src="assets/bento/links/x-dark.svg" alt="X — @kanishq5054" width="24%"></picture></a>
 </p>

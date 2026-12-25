@@ -1,10 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="840" height="260" viewBox="0 0 840 260" role="img" aria-labelledby="t d">
-  <title id="t">Timeline, labs, and usual tools</title>
-  <desc id="d">Timeline from 2022 MTA Python to 2026 CRTA and M.Tech Cyber Security at NFSU, plus TryHackMe, Hack The Box, and daily security tools.</desc>
+  <title id="t">Certifications, labs, and tools</title>
+  <desc id="d">Timeline of certifications and research from 2022 to 2026, TryHackMe and Hack The Box profiles, and security tools.</desc>
   <!-- Left tall card: 2022 -> 2026 timeline -->
   <rect x="0.5" y="0.5" width="488" height="259" rx="14" fill="#11161f" stroke="#242d3d" stroke-width="1"/>
-  <text x="26" y="34" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#728095">timeline · 2022 → 2026</text>
-  <text x="462" y="34" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#728095">9 certs</text>
+  <text x="26" y="34" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#728095">certifications &amp; milestones</text>
   <line x1="94" y1="76" x2="94" y2="214" stroke="#242d3d" stroke-width="1.8"/>
   <text x="78" y="80" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" fill="#56d38b">2026</text>
   <circle cx="94" cy="76" r="5.5" fill="#56d38b"/>
@@ -21,7 +20,7 @@
   <text x="78" y="218" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" fill="#e58aa8">2022</text>
   <circle cx="94" cy="214" r="5.5" fill="#e58aa8"/>
   <circle cx="94" cy="214" r="2" fill="#11161f"/>
-  <text x="114" y="218.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13.5" fill="#e6edf3">MTA Python — where this started</text>
+  <text x="114" y="218.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13.5" fill="#e6edf3">MTA Python</text>
 
   <!-- Right top mini-tile: labs -->
   <rect x="502.5" y="0.5" width="337" height="136" rx="14" fill="#11161f" stroke="#242d3d" stroke-width="1"/>
@@ -33,7 +32,7 @@
 
   <!-- Right bottom mini-tile: tools -->
   <rect x="502.5" y="150.5" width="337" height="109" rx="14" fill="#11161f" stroke="#242d3d" stroke-width="1"/>
-  <text x="527" y="175" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#728095">usual tools</text>
+  <text x="527" y="175" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#728095">tools</text>
   <rect x="527" y="187" width="46" height="24" rx="6" fill="#171e2b" stroke="#242d3d" stroke-width="1"/>
   <text x="550.0" y="203.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#a4b0be">burp</text>
   <rect x="581" y="187" width="46" height="24" rx="6" fill="#171e2b" stroke="#242d3d" stroke-width="1"/>

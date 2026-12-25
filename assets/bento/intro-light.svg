@@ -1,33 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="214" viewBox="0 0 840 214" role="img" aria-labelledby="t d">
-  <title id="t">Kanishq (S3N5E) — intro and current focus</title>
-  <desc id="d">Night shift in Gandhinagar. Working across PCAPs and HTTP detection, drone flight log forensics, explainable vulnerability assessment, and ESP32 SRAM PUF experiments.</desc>
-  <!-- Left card: human note -->
-  <rect x="0.5" y="0.5" width="505" height="213" rx="14" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
-  <text x="26" y="34" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#667085">kanishq@s3n5e</text>
-  <text x="26" y="68" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="21" font-weight="700" letter-spacing="-0.3" fill="#1f2328">Night shift, Gandhinagar.</text>
-  <text x="26" y="99" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#4b5563">Breaking things was what got me into security.</text>
-  <text x="26" y="121" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#4b5563">Figuring out why they break — and proving it cleanly —</text>
-  <text x="26" y="143" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#4b5563">is what kept me here.</text>
-  <line x1="26" y1="164" x2="480" y2="164" stroke="#e2e7ed" stroke-width="1"/>
-  <text x="26" y="191" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#9a6700">"passionate about security... therapy was too expensive."</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="123" viewBox="0 0 840 123" role="img" aria-labelledby="t d">
+  <title id="t">S3N5E profile summary</title>
+  <desc id="d">Cybersecurity Researcher and Engineer focusing on offensive security, AI security, and digital forensics. M.Tech Cyber Security at NFSU, Gandhinagar.</desc>
+  <!-- Left card: role & focus -->
+  <rect x="0.5" y="0.5" width="496" height="122" rx="14" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+  <text x="26" y="34" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#667085">focus</text>
+  <text x="26" y="66" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="18.5" font-weight="700" letter-spacing="-0.2" fill="#1f2328">Cybersecurity Researcher &amp; Engineer</text>
+  <text x="26" y="95" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13.5" fill="#4b5563">Offensive security · AI security · Digital forensics</text>
 
-  <!-- Right card: what's open on the desk -->
-  <rect x="519.5" y="0.5" width="320" height="213" rx="14" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
-  <text x="544" y="34" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#667085">on the desk</text>
-  <circle cx="810" cy="30" r="3.5" fill="#1a7f37"/>
-
-  <circle cx="548" cy="64" r="3.5" fill="#0969da"/>
-  <text x="562" y="68.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2328">PCAPs &amp; HTTP detection</text>
-
-  <circle cx="548" cy="91" r="3.5" fill="#9a6700"/>
-  <text x="562" y="95.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2328">Drone flight log forensics</text>
-
-  <circle cx="548" cy="118" r="3.5" fill="#1a7f37"/>
-  <text x="562" y="122.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2328">Explainable vuln assessment</text>
-
-  <circle cx="548" cy="145" r="3.5" fill="#bf3989"/>
-  <text x="562" y="149.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13.5" fill="#1f2328">ESP32 SRAM PUF bench</text>
-
-  <line x1="544" y1="164" x2="814" y2="164" stroke="#e2e7ed" stroke-width="1"/>
-  <text x="544" y="191" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#667085">python · ts · c/c++ · bash · linux</text>
+  <!-- Right card: education & languages -->
+  <rect x="510.5" y="0.5" width="329" height="122" rx="14" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+  <text x="535" y="34" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#667085">languages &amp; education</text>
+  <text x="535" y="64" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#1f2328">M.Tech Cyber Security</text>
+  <text x="535" y="83" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.5" fill="#4b5563">NFSU, Gandhinagar</text>
+  <text x="535" y="106" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#667085">python · ts · c/c++ · bash · linux</text>
 </svg>

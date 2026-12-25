@@ -1,11 +1,10 @@
 <p align="center">
-  <img src="assets/s3n5e-banner.png" alt="S3N5E — Kanishq, Cybersecurity Researcher & Engineer" width="100%" />
+  <img src="assets/s3n5e-banner.png" alt="S3N5E — Kanishq" width="100%" />
 </p>
 
 <h2 align="center">Kanishq · <code>S3N5E</code></h2>
 
 <p align="center">
-  M.Tech Cyber Security · NFSU, Gandhinagar<br>
   <a href="https://s3n5e.netlify.app">s3n5e.netlify.app</a> ·
   <a href="https://orcid.org/0009-0002-8493-0725">ORCID</a> ·
   <a href="https://www.linkedin.com/in/kanishq-290154214/">LinkedIn</a> ·
@@ -13,46 +12,40 @@
   <a href="https://app.hackthebox.com/profile/1803320">Hack The Box</a>
 </p>
 
-<!-- Bento Row 1: Intro & Desk -->
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/bento/intro-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="assets/bento/intro-light.svg" />
-    <img src="assets/bento/intro-dark.svg" alt="Night shift in Gandhinagar — working on PCAPs and HTTP detection, drone flight log forensics, explainable vulnerability assessment, and ESP32 SRAM PUF experiments." width="100%" />
+    <img src="assets/bento/intro-dark.svg" alt="Cybersecurity Researcher and Engineer focusing on offensive security, AI security, and digital forensics. M.Tech Cyber Security at NFSU, Gandhinagar." width="100%" />
   </picture>
 </p>
 
-<!-- Bento Row 2: Builds & Research -->
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/bento/builds-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="assets/bento/builds-light.svg" />
-    <img src="assets/bento/builds-dark.svg" alt="Selected builds and research: AgentLessSOC, DroneParser, AgentOnTheBeach (private prototypes), ICISPD 2025 AI-powered vulnerability assessment (XAI), and ESP32 SRAM PUF research." width="100%" />
+    <img src="assets/bento/builds-dark.svg" alt="AgentLessSOC, DroneParser, AgentOnTheBeach (private prototypes), ICISPD 2025 AI-powered vulnerability assessment (XAI), and ESP32 SRAM PUF research." width="100%" />
   </picture>
 </p>
 
-<!-- Bento Row 3: Timeline, Labs & Tools -->
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/bento/journey-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="assets/bento/journey-light.svg" />
-    <img src="assets/bento/journey-dark.svg" alt="Timeline from 2022 MTA Python to 2026 CRTA and M.Tech Cyber Security at NFSU, plus TryHackMe, Hack The Box, and daily security tools." width="100%" />
+    <img src="assets/bento/journey-dark.svg" alt="Certifications and milestones from 2022 to 2026, TryHackMe and Hack The Box profiles, and security tools." width="100%" />
   </picture>
 </p>
 
-### Public code
+### Public Repositories
 
-| Repo | Notes | Lang |
+| Repo | Description | Language |
 |---|---|---|
-| [`hash-identifier`](https://github.com/climp-hub/hash-identifier) | Small CLI helper for spotting hash formats | `Python` |
-| [`CyberSecurity`](https://github.com/climp-hub/CyberSecurity) | Security scripts and lab utilities | `Python` |
-| [`SecurityQuizWebApp`](https://github.com/climp-hub/SecurityQuizWebApp) | Web app for practicing security basics | `JavaScript` |
-| [`climp-hub`](https://github.com/climp-hub/climp-hub) | This profile and its Bento SVG assets | `SVG` · `Actions` |
-
-> *AgentLessSOC*, *DroneParser*, and *AgentOnTheBeach* are private prototypes — high-level summaries only, no source or internal endpoints published here.
+| [`hash-identifier`](https://github.com/climp-hub/hash-identifier) | Identifies cryptographic and password hash formats | `Python` |
+| [`CyberSecurity`](https://github.com/climp-hub/CyberSecurity) | Security scripts and utilities | `Python` |
+| [`SecurityQuizWebApp`](https://github.com/climp-hub/SecurityQuizWebApp) | Web app for cybersecurity practice | `JavaScript` |
 
 <details>
-<summary>Full certification list (9)</summary>
+<summary>Certifications (9)</summary>
 
 <br>
 
@@ -71,7 +64,7 @@
 </details>
 
 <details>
-<summary>Contribution City (live activity skyline)</summary>
+<summary>Contribution City</summary>
 
 <br>
 
@@ -80,13 +73,7 @@
 </p>
 
 <p align="center">
-  <sub>Generated automatically from <code>climp-hub</code> activity via <a href="https://github.com/partialHuman/contribution-city"><code>partialHuman/contribution-city</code></a> (<code>v1.3.0</code> · <code>copper-forge</code> · <code>dense-grid</code> · <code>detailed</code> · <code>tall</code>). Add a <code>read:user</code> PAT as <code>CONTRIBUTIONS_TOKEN</code> in Actions secrets to include anonymous private counts.</sub>
+  <sub>Generated via <a href="https://github.com/partialHuman/contribution-city"><code>partialHuman/contribution-city</code></a>.</sub>
 </p>
 
 </details>
-
----
-
-<p align="center">
-  <sub>Curious enough to break it. Patient enough to understand it. Responsible enough to fix it.</sub>
-</p>

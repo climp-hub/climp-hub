@@ -30,13 +30,6 @@
   <img src="assets/contribution-city.svg" alt="Contribution City generated from climp-hub GitHub contribution data" width="100%" />
 </p>
 
-### Public Repositories
-
-| Repo | Description | Language |
-|---|---|---|
-| [`hash-identifier`](https://github.com/climp-hub/hash-identifier) | Identifies cryptographic and password hash formats | `Python` |
-| [`CyberSecurity`](https://github.com/climp-hub/CyberSecurity) | Security scripts and utilities | `Python` |
-| [`SecurityQuizWebApp`](https://github.com/climp-hub/SecurityQuizWebApp) | Web app for cybersecurity practice | `JavaScript` |
 
 <details>
 <summary>Certifications (9)</summary>
